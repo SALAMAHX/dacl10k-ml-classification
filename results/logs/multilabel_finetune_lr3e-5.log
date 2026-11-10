@@ -1,0 +1,13 @@
+== multilabel_finetune_lr3e-5 | task=multilabel strategy=finetune device=mps | train=5893 val=1041 | trainable params=11,186,259
+epoch  1 | train loss 0.9910 acc 0.658 | val loss 0.9081 acc 0.708 F1 0.428 | 60s
+epoch  2 | train loss 0.8012 acc 0.759 | val loss 0.8561 acc 0.753 F1 0.470 | 64s
+epoch  3 | train loss 0.6995 acc 0.796 | val loss 0.8491 acc 0.793 F1 0.493 | 22s
+epoch  4 | train loss 0.6150 acc 0.825 | val loss 0.8479 acc 0.801 F1 0.505 | 24s
+epoch  5 | train loss 0.5401 acc 0.848 | val loss 0.8984 acc 0.815 F1 0.524 | 22s
+epoch  6 | train loss 0.4766 acc 0.868 | val loss 0.9541 acc 0.830 F1 0.529 | 120s
+epoch  7 | train loss 0.4117 acc 0.886 | val loss 1.0199 acc 0.835 F1 0.542 | 23s
+epoch  8 | train loss 0.3661 acc 0.900 | val loss 1.0475 acc 0.837 F1 0.537 | 24s
+epoch  9 | train loss 0.3199 acc 0.912 | val loss 1.1278 acc 0.836 F1 0.538 | 22s
+epoch 10 | train loss 0.2782 acc 0.925 | val loss 1.2415 acc 0.848 F1 0.541 | 64s
+early stopping: no val-F1 improvement for 3 epochs
+done: best epoch 7, val F1 0.542, 445s

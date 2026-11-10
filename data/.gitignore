@@ -1,0 +1,4 @@
+# the dataset (CC BY-NC 4.0) and its caches are never committed; only the instructions are
+*
+!.gitignore
+!README.md

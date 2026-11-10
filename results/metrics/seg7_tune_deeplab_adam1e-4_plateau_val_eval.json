@@ -1,0 +1,23 @@
+{
+  "name": "seg7_tune_deeplab_adam1e-4_plateau",
+  "split": "val",
+  "miou": 0.3603679140525759,
+  "mean_dice": 0.5131241081690893,
+  "mean_precision": 0.5503846006799847,
+  "mean_recall": 0.4974086028100268,
+  "per_class_iou": {
+    "Crack": 0.2592,
+    "ACrack": 0.6191,
+    "Efflorescence": 0.4057,
+    "Rust": 0.3834,
+    "Cavity": 0.1136,
+    "Spalling": 0.4074,
+    "ExposedRebars": 0.3342
+  },
+  "parameters": 26679127,
+  "device": "cuda",
+  "best_epoch": 39,
+  "latency_ms": 5.49,
+  "fps": 182.1,
+  "peak_gpu_memory_mb": 1241.5
+}

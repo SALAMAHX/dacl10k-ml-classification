@@ -1,0 +1,28 @@
+{
+  "name": "binary_finetune_lr3e-5",
+  "config": {
+    "task": "binary",
+    "image_size": 224,
+    "batch_size": 32,
+    "weight_decay": 0.0001,
+    "seed": 42,
+    "num_workers": 4,
+    "name": "binary_finetune_lr3e-5",
+    "strategy": "finetune",
+    "lr": 3e-05,
+    "head_lr": 0.00030000000000000003,
+    "max_epochs": 12,
+    "patience": 3
+  },
+  "device": "mps",
+  "best_epoch": 2,
+  "epochs_run": 5,
+  "best_val_f1": 0.5289747399702823,
+  "train_seconds": 153.3,
+  "parameters_total": 11177025,
+  "parameters_trained": 11177025,
+  "val_tuned_thresholds": [
+    0.58
+  ],
+  "checkpoint": "binary_finetune_lr3e-5.pt"
+}

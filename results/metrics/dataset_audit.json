@@ -1,0 +1,414 @@
+{
+  "subset_counts": {
+    "train": 5893,
+    "val": 1041,
+    "unlabeled": 1011,
+    "test": 975,
+    "dropped_duplicate": 2
+  },
+  "label_names_expected_19": [
+    "Crack",
+    "ACrack",
+    "Wetspot",
+    "Efflorescence",
+    "Rust",
+    "Rockpocket",
+    "Hollowareas",
+    "Cavity",
+    "Spalling",
+    "Graffiti",
+    "Weathering",
+    "Restformwork",
+    "ExposedRebars",
+    "Bearing",
+    "EJoint",
+    "Drainage",
+    "PEquipment",
+    "JTape",
+    "WConccor"
+  ],
+  "seven_class_indices": {
+    "Crack": 0,
+    "ACrack": 1,
+    "Efflorescence": 3,
+    "Rust": 4,
+    "Cavity": 7,
+    "Spalling": 8,
+    "ExposedRebars": 12
+  },
+  "annotation": {
+    "shape_types": {
+      "polygon": 62323
+    },
+    "unknown_label_names": {},
+    "polygons_with_fewer_than_3_points": 0,
+    "image_size_mismatch_between_json_and_file": 10,
+    "exif_orientation_counts": {
+      "1": 7898,
+      "6": 9,
+      "3": 1,
+      "8": 1
+    },
+    "images_with_zero_regions": {
+      "test": 9,
+      "train": 53,
+      "val": 9
+    }
+  },
+  "polygons_under_1px2_at_512": {
+    "ACrack": {
+      "tiny": 0,
+      "total": 424
+    },
+    "Cavity": {
+      "tiny": 7,
+      "total": 9271
+    },
+    "Crack": {
+      "tiny": 0,
+      "total": 3626
+    },
+    "Efflorescence": {
+      "tiny": 0,
+      "total": 3965
+    },
+    "ExposedRebars": {
+      "tiny": 0,
+      "total": 2000
+    },
+    "Rust": {
+      "tiny": 0,
+      "total": 14720
+    },
+    "Spalling": {
+      "tiny": 0,
+      "total": 9883
+    }
+  },
+  "duplicates": {
+    "md5_shared_val_train": 0,
+    "dhash_nearest_val_to_train": {
+      "<= 0 bits": 2,
+      "<= 2 bits": 8,
+      "<= 4 bits": 35,
+      "<= 6 bits": 75,
+      "<= 8 bits": 163,
+      "<= 10 bits": 273
+    },
+    "md5_shared_test_train": 0,
+    "dhash_nearest_test_to_train": {
+      "<= 0 bits": 1,
+      "<= 2 bits": 11,
+      "<= 4 bits": 35,
+      "<= 6 bits": 69,
+      "<= 8 bits": 140,
+      "<= 10 bits": 260
+    },
+    "md5_shared_test_val": 0,
+    "dhash_nearest_test_to_val": {
+      "<= 0 bits": 2,
+      "<= 2 bits": 8,
+      "<= 4 bits": 21,
+      "<= 6 bits": 42,
+      "<= 8 bits": 84,
+      "<= 10 bits": 155
+    }
+  },
+  "class_statistics": {
+    "train": {
+      "images": 5893,
+      "images_containing_class": {
+        "Crack": 1468,
+        "ACrack": 269,
+        "Efflorescence": 1273,
+        "Rust": 2919,
+        "Cavity": 1025,
+        "Spalling": 2781,
+        "ExposedRebars": 654
+      },
+      "pixel_fraction_of_all_pixels": {
+        "Crack": 0.00344,
+        "ACrack": 0.01305,
+        "Efflorescence": 0.02075,
+        "Rust": 0.02213,
+        "Cavity": 0.00874,
+        "Spalling": 0.02594,
+        "ExposedRebars": 0.00143
+      },
+      "pixel_fraction_of_the_7class_foreground": {
+        "Crack": 0.0397,
+        "ACrack": 0.1506,
+        "Efflorescence": 0.2394,
+        "Rust": 0.2553,
+        "Cavity": 0.1008,
+        "Spalling": 0.2993,
+        "ExposedRebars": 0.0165
+      },
+      "foreground_7class_fraction_of_all_pixels": 0.08666,
+      "pixels_with_2plus_of_the_7_classes_fraction_of_foreground": 0.08707,
+      "background_pixels_carrying_one_of_the_other_12_classes_fraction_of_background": 0.26137,
+      "overlap_pixels_matrix_rows_in_cols_fraction_of_row_class": {
+        "Crack": {
+          "ACrack": 0.004,
+          "Efflorescence": 0.0694,
+          "Rust": 0.0254,
+          "Cavity": 0.0231,
+          "Spalling": 0.0349,
+          "ExposedRebars": 0.0001
+        },
+        "ACrack": {
+          "Crack": 0.001,
+          "Efflorescence": 0.195,
+          "Rust": 0.0131,
+          "Cavity": 0.0414,
+          "Spalling": 0.0064,
+          "ExposedRebars": 0.0
+        },
+        "Efflorescence": {
+          "Crack": 0.0115,
+          "ACrack": 0.1227,
+          "Rust": 0.0288,
+          "Cavity": 0.004,
+          "Spalling": 0.0173,
+          "ExposedRebars": 0.0016
+        },
+        "Rust": {
+          "Crack": 0.004,
+          "ACrack": 0.0077,
+          "Efflorescence": 0.027,
+          "Cavity": 0.0027,
+          "Spalling": 0.1133,
+          "ExposedRebars": 0.0615
+        },
+        "Cavity": {
+          "Crack": 0.0091,
+          "ACrack": 0.0618,
+          "Efflorescence": 0.0096,
+          "Rust": 0.0068,
+          "Spalling": 0.0049,
+          "ExposedRebars": 0.0018
+        },
+        "Spalling": {
+          "Crack": 0.0046,
+          "ACrack": 0.0032,
+          "Efflorescence": 0.0138,
+          "Rust": 0.0966,
+          "Cavity": 0.0016,
+          "ExposedRebars": 0.0441
+        },
+        "ExposedRebars": {
+          "Crack": 0.0002,
+          "ACrack": 0.0004,
+          "Efflorescence": 0.0238,
+          "Rust": 0.9531,
+          "Cavity": 0.0109,
+          "Spalling": 0.7999
+        }
+      }
+    },
+    "val": {
+      "images": 1041,
+      "images_containing_class": {
+        "Crack": 259,
+        "ACrack": 63,
+        "Efflorescence": 250,
+        "Rust": 531,
+        "Cavity": 163,
+        "Spalling": 480,
+        "ExposedRebars": 119
+      },
+      "pixel_fraction_of_all_pixels": {
+        "Crack": 0.0033,
+        "ACrack": 0.02143,
+        "Efflorescence": 0.02288,
+        "Rust": 0.02673,
+        "Cavity": 0.00476,
+        "Spalling": 0.02691,
+        "ExposedRebars": 0.0018
+      },
+      "pixel_fraction_of_the_7class_foreground": {
+        "Crack": 0.0343,
+        "ACrack": 0.2225,
+        "Efflorescence": 0.2375,
+        "Rust": 0.2775,
+        "Cavity": 0.0494,
+        "Spalling": 0.2794,
+        "ExposedRebars": 0.0187
+      },
+      "foreground_7class_fraction_of_all_pixels": 0.09632,
+      "pixels_with_2plus_of_the_7_classes_fraction_of_foreground": 0.1025,
+      "background_pixels_carrying_one_of_the_other_12_classes_fraction_of_background": 0.26573,
+      "overlap_pixels_matrix_rows_in_cols_fraction_of_row_class": {
+        "Crack": {
+          "ACrack": 0.0012,
+          "Efflorescence": 0.0652,
+          "Rust": 0.0197,
+          "Cavity": 0.0055,
+          "Spalling": 0.0119,
+          "ExposedRebars": 0.0
+        },
+        "ACrack": {
+          "Crack": 0.0002,
+          "Efflorescence": 0.2205,
+          "Rust": 0.0001,
+          "Cavity": 0.0099,
+          "Spalling": 0.0087,
+          "ExposedRebars": 0.0
+        },
+        "Efflorescence": {
+          "Crack": 0.0094,
+          "ACrack": 0.2065,
+          "Rust": 0.0294,
+          "Cavity": 0.0025,
+          "Spalling": 0.0439,
+          "ExposedRebars": 0.0007
+        },
+        "Rust": {
+          "Crack": 0.0024,
+          "ACrack": 0.0001,
+          "Efflorescence": 0.0252,
+          "Cavity": 0.0003,
+          "Spalling": 0.1038,
+          "ExposedRebars": 0.0652
+        },
+        "Cavity": {
+          "Crack": 0.0038,
+          "ACrack": 0.0447,
+          "Efflorescence": 0.0119,
+          "Rust": 0.0014,
+          "Spalling": 0.0008,
+          "ExposedRebars": 0.0
+        },
+        "Spalling": {
+          "Crack": 0.0015,
+          "ACrack": 0.007,
+          "Efflorescence": 0.0373,
+          "Rust": 0.1031,
+          "Cavity": 0.0001,
+          "ExposedRebars": 0.0503
+        },
+        "ExposedRebars": {
+          "Crack": 0.0,
+          "ACrack": 0.0,
+          "Efflorescence": 0.0091,
+          "Rust": 0.9698,
+          "Cavity": 0.0,
+          "Spalling": 0.7522
+        }
+      }
+    },
+    "test": {
+      "images": 975,
+      "images_containing_class": {
+        "Crack": 254,
+        "ACrack": 42,
+        "Efflorescence": 206,
+        "Rust": 465,
+        "Cavity": 167,
+        "Spalling": 477,
+        "ExposedRebars": 104
+      },
+      "pixel_fraction_of_all_pixels": {
+        "Crack": 0.0036,
+        "ACrack": 0.01218,
+        "Efflorescence": 0.01698,
+        "Rust": 0.02181,
+        "Cavity": 0.0074,
+        "Spalling": 0.02551,
+        "ExposedRebars": 0.001
+      },
+      "pixel_fraction_of_the_7class_foreground": {
+        "Crack": 0.044,
+        "ACrack": 0.1487,
+        "Efflorescence": 0.2073,
+        "Rust": 0.2663,
+        "Cavity": 0.0904,
+        "Spalling": 0.3114,
+        "ExposedRebars": 0.0122
+      },
+      "foreground_7class_fraction_of_all_pixels": 0.08191,
+      "pixels_with_2plus_of_the_7_classes_fraction_of_foreground": 0.07023,
+      "background_pixels_carrying_one_of_the_other_12_classes_fraction_of_background": 0.25801,
+      "overlap_pixels_matrix_rows_in_cols_fraction_of_row_class": {
+        "Crack": {
+          "ACrack": 0.0002,
+          "Efflorescence": 0.0185,
+          "Rust": 0.0307,
+          "Cavity": 0.0218,
+          "Spalling": 0.0262,
+          "ExposedRebars": 0.0
+        },
+        "ACrack": {
+          "Crack": 0.0001,
+          "Efflorescence": 0.0894,
+          "Rust": 0.0033,
+          "Cavity": 0.0557,
+          "Spalling": 0.0047,
+          "ExposedRebars": 0.0
+        },
+        "Efflorescence": {
+          "Crack": 0.0039,
+          "ACrack": 0.0641,
+          "Rust": 0.0259,
+          "Cavity": 0.0003,
+          "Spalling": 0.0167,
+          "ExposedRebars": 0.0001
+        },
+        "Rust": {
+          "Crack": 0.0051,
+          "ACrack": 0.0018,
+          "Efflorescence": 0.0202,
+          "Cavity": 0.0022,
+          "Spalling": 0.1152,
+          "ExposedRebars": 0.0441
+        },
+        "Cavity": {
+          "Crack": 0.0106,
+          "ACrack": 0.0916,
+          "Efflorescence": 0.0008,
+          "Rust": 0.0066,
+          "Spalling": 0.0166,
+          "ExposedRebars": 0.0003
+        },
+        "Spalling": {
+          "Crack": 0.0037,
+          "ACrack": 0.0022,
+          "Efflorescence": 0.0111,
+          "Rust": 0.0985,
+          "Cavity": 0.0048,
+          "ExposedRebars": 0.0321
+        },
+        "ExposedRebars": {
+          "Crack": 0.0,
+          "ACrack": 0.0,
+          "Efflorescence": 0.0024,
+          "Rust": 0.9633,
+          "Cavity": 0.0019,
+          "Spalling": 0.8195
+        }
+      }
+    }
+  },
+  "rasterisation_fidelity_val_sample": {
+    "images": 120,
+    "iou_512_vs_fullres_nearest": {
+      "Crack": 0.9513,
+      "ACrack": 0.9968,
+      "Efflorescence": 0.9764,
+      "Rust": 0.9748,
+      "Cavity": 0.9666,
+      "Spalling": 0.9879,
+      "ExposedRebars": 0.9302
+    },
+    "classes_present_at_fullres_but_empty_at_512": 0
+  },
+  "figure_examples": [
+    "dacl10k_v2_train_2616",
+    "dacl10k_v2_train_2837",
+    "dacl10k_v2_train_4174",
+    "dacl10k_v2_train_6476",
+    "dacl10k_v2_train_0616",
+    "dacl10k_v2_train_0596",
+    "dacl10k_v2_train_5704"
+  ]
+}

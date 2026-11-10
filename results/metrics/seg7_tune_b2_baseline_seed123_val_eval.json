@@ -1,0 +1,23 @@
+{
+  "name": "seg7_tune_b2_baseline_seed123",
+  "split": "val",
+  "miou": 0.39278111912524155,
+  "mean_dice": 0.5442911283335734,
+  "mean_precision": 0.5919067863538375,
+  "mean_recall": 0.510335685992728,
+  "per_class_iou": {
+    "Crack": 0.2803,
+    "ACrack": 0.6793,
+    "Efflorescence": 0.4479,
+    "Rust": 0.4371,
+    "Cavity": 0.1169,
+    "Spalling": 0.4442,
+    "ExposedRebars": 0.3439
+  },
+  "parameters": 24723911,
+  "device": "cuda",
+  "best_epoch": 28,
+  "latency_ms": 11.31,
+  "fps": 88.5,
+  "peak_gpu_memory_mb": 1709.3
+}

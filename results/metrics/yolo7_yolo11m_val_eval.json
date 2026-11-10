@@ -1,0 +1,23 @@
+{
+  "name": "yolo7_yolo11m",
+  "split": "val",
+  "miou": 0.2734261219902087,
+  "mean_dice": 0.40322397270286736,
+  "mean_precision": 0.5081608717522708,
+  "mean_recall": 0.3480472091445326,
+  "per_class_iou": {
+    "Crack": 0.2673,
+    "ACrack": 0.5219,
+    "Efflorescence": 0.336,
+    "Rust": 0.3445,
+    "Cavity": 0.0515,
+    "Spalling": 0.3486,
+    "ExposedRebars": 0.044
+  },
+  "parameters": 22364613,
+  "device": "cuda",
+  "conf": 0.25,
+  "peak_gpu_memory_mb": null,
+  "latency_ms": 11.61,
+  "fps": 86.1
+}

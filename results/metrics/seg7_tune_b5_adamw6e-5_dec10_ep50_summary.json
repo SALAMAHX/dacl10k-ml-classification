@@ -1,0 +1,36 @@
+{
+  "name": "seg7_tune_b5_adamw6e-5_dec10_ep50",
+  "config": {
+    "task": "segmentation",
+    "classes": [
+      "Crack",
+      "ACrack",
+      "Efflorescence",
+      "Rust",
+      "Cavity",
+      "Spalling",
+      "ExposedRebars"
+    ],
+    "image_size": 512,
+    "batch_size": 8,
+    "seed": 42,
+    "num_workers": 4,
+    "augment": true,
+    "lr": 6e-05,
+    "warmup_epochs": 2,
+    "max_epochs": 50,
+    "dice_weight": 1.0,
+    "bce_weight": 0.0,
+    "name": "seg7_tune_b5_adamw6e-5_dec10_ep50",
+    "arch": "segformer",
+    "encoder": "mit_b5",
+    "optimizer": "adamw",
+    "weight_decay": 0.01,
+    "decoder_lr_mult": 10
+  },
+  "device": "cuda",
+  "best_epoch": 18,
+  "best_val_miou": 0.40014811087329055,
+  "train_seconds": 15956.6,
+  "parameters": 81970631
+}

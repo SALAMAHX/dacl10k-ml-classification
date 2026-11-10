@@ -1,0 +1,110 @@
+{
+  "all_passed": false,
+  "checks": [
+    {
+      "check": "five final models are listed",
+      "passed": true,
+      "detail": "seg7_unet_resnet50, seg7_deeplabv3plus_resnet50, seg7_segformer_b2, seg7_tune_b5_adamw6e-5_dec10, yolo7_yolo11m"
+    },
+    {
+      "check": "seg7_unet_resnet50: completed run with a checkpoint on disk",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "seg7_unet_resnet50: checkpoint hash equals the pre-audit manifest",
+      "passed": true,
+      "detail": "bd9e2eae6662"
+    },
+    {
+      "check": "seg7_deeplabv3plus_resnet50: completed run with a checkpoint on disk",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "seg7_deeplabv3plus_resnet50: checkpoint hash equals the pre-audit manifest",
+      "passed": true,
+      "detail": "3fd526589e10"
+    },
+    {
+      "check": "seg7_segformer_b2: completed run with a checkpoint on disk",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "seg7_segformer_b2: checkpoint hash equals the pre-audit manifest",
+      "passed": true,
+      "detail": "e85e722e7b9f"
+    },
+    {
+      "check": "seg7_tune_b5_adamw6e-5_dec10: completed run with a checkpoint on disk",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "seg7_tune_b5_adamw6e-5_dec10: checkpoint hash equals the pre-audit manifest",
+      "passed": true,
+      "detail": "95b8809cc81c"
+    },
+    {
+      "check": "yolo7_yolo11m: completed run with a checkpoint on disk",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "yolo7_yolo11m: checkpoint hash equals the pre-audit manifest",
+      "passed": true,
+      "detail": "5d5e171a7382"
+    },
+    {
+      "check": "no test-split result file exists yet (still blind)",
+      "passed": false,
+      "detail": "TEST_RUN_LOG.md, canonical_summary.json, seg7_deeplabv3plus_resnet50__cached512_per_class.csv"
+    },
+    {
+      "check": "canonical scorer reproduces the reported validation mIoU of all five final models (<= 1e-4)",
+      "passed": true,
+      "detail": "worst 3.4e-05"
+    },
+    {
+      "check": "975 test photos with annotation files",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "docs/DATASET_AUDIT.md exists",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "docs/METRIC_AUDIT.md exists",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "docs/TRAINING_AUDIT.md exists",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "docs/EXPERIMENT_AUDIT.md exists",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "docs/FINAL_SELECTION.md exists",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "docs/TEST_PROTOCOL.md exists",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unit tests pass",
+      "passed": true,
+      "detail": "23 passed in 7.63s"
+    }
+  ]
+}

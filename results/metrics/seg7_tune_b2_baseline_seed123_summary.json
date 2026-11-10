@@ -1,0 +1,33 @@
+{
+  "name": "seg7_tune_b2_baseline_seed123",
+  "config": {
+    "task": "segmentation",
+    "classes": [
+      "Crack",
+      "ACrack",
+      "Efflorescence",
+      "Rust",
+      "Cavity",
+      "Spalling",
+      "ExposedRebars"
+    ],
+    "image_size": 512,
+    "batch_size": 8,
+    "seed": 123,
+    "num_workers": 4,
+    "augment": true,
+    "lr": 0.0001,
+    "warmup_epochs": 2,
+    "max_epochs": 30,
+    "dice_weight": 1.0,
+    "bce_weight": 0.0,
+    "name": "seg7_tune_b2_baseline_seed123",
+    "arch": "segformer",
+    "encoder": "mit_b2"
+  },
+  "device": "cuda",
+  "best_epoch": 28,
+  "best_val_miou": 0.39278111912524155,
+  "train_seconds": 4138.6,
+  "parameters": 24723911
+}
