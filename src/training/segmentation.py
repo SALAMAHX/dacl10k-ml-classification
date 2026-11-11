@@ -33,19 +33,30 @@ from src.training.utils import get_device, set_seed
 
 
 class SegLoss(torch.nn.Module):
-    """Weighted sum of multi-label Dice and per-class binary cross-entropy."""
+    """Weighted sum of multi-label losses. Dice and BCE are the original recipe; the others are opt-in
+    (weight 0 = off): Tversky (alpha weighs false positives, beta false negatives, so beta > alpha favours
+    recall), Lovasz (a direct surrogate for IoU) and focal (down-weights easy pixels)."""
 
-    def __init__(self, dice_weight=1.0, bce_weight=0.0):
+    def __init__(self, dice_weight=1.0, bce_weight=0.0, tversky_weight=0.0, tversky_alpha=0.3,
+                 tversky_beta=0.7, lovasz_weight=0.0, focal_weight=0.0):
         super().__init__()
-        self.dice_weight, self.bce_weight = dice_weight, bce_weight
-        self.dice = smp.losses.DiceLoss(mode="multilabel", from_logits=True)
-        self.bce = torch.nn.BCEWithLogitsLoss()
+        self.weights = {"dice": dice_weight, "bce": bce_weight, "tversky": tversky_weight,
+                        "lovasz": lovasz_weight, "focal": focal_weight}
+        self.terms = torch.nn.ModuleDict()
+        if dice_weight:
+            self.terms["dice"] = smp.losses.DiceLoss(mode="multilabel", from_logits=True)
+        if bce_weight:
+            self.terms["bce"] = torch.nn.BCEWithLogitsLoss()
+        if tversky_weight:
+            self.terms["tversky"] = smp.losses.TverskyLoss(
+                mode="multilabel", from_logits=True, alpha=tversky_alpha, beta=tversky_beta)
+        if lovasz_weight:
+            self.terms["lovasz"] = smp.losses.LovaszLoss(mode="multilabel", from_logits=True)
+        if focal_weight:
+            self.terms["focal"] = smp.losses.FocalLoss(mode="multilabel")
 
     def forward(self, logits, target):
-        loss = self.dice_weight * self.dice(logits, target)
-        if self.bce_weight:
-            loss = loss + self.bce_weight * self.bce(logits, target)
-        return loss
+        return sum(self.weights[name] * term(logits, target) for name, term in self.terms.items())
 
 
 def learning_rate_factor(epoch, warmup, max_epochs):
@@ -155,7 +166,9 @@ def run_experiment(cfg, resume=False):
     device = get_device()
     train_loader, val_loader = make_loaders(cfg)
     model = build_model(cfg).to(device)
-    loss_fn = SegLoss(cfg["dice_weight"], cfg["bce_weight"]).to(device)
+    loss_fn = SegLoss(
+        cfg["dice_weight"], cfg["bce_weight"], cfg.get("tversky_weight", 0.0), cfg.get("tversky_alpha", 0.3),
+        cfg.get("tversky_beta", 0.7), cfg.get("lovasz_weight", 0.0), cfg.get("focal_weight", 0.0)).to(device)
     optimizer = make_optimizer(model, cfg)
     scheduler = make_scheduler(optimizer, cfg)
     log(f"== {name} | {cfg['arch']} + {cfg['encoder']} | {len(config_classes(cfg))} classes | "
