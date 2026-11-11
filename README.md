@@ -1,6 +1,6 @@
 # Bridge-defect detection on DACL10K
 
-ECE 9611 course project and master's research, by Meshal Salamah (single-author project).
+ECE 9611 course project and master's research, by Meshal Salamah.
 
 Bridge-inspection photos from DACL10K v2 are used for two tasks, in two stages:
 
