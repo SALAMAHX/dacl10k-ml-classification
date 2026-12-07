@@ -1,0 +1,28 @@
+{
+  "task": "segmentation",
+  "classes": [
+    "Crack",
+    "ACrack",
+    "Efflorescence",
+    "Rust",
+    "Cavity",
+    "Spalling",
+    "ExposedRebars"
+  ],
+  "image_size": 512,
+  "batch_size": 16,
+  "seed": 42,
+  "num_workers": 4,
+  "augment": true,
+  "lr": 0.01,
+  "max_epochs": 40,
+  "dice_weight": 1.0,
+  "bce_weight": 0.0,
+  "name": "seg7_segformer_b2_plateau_bs16",
+  "arch": "segformer",
+  "encoder": "mit_b2",
+  "scheduler": "plateau",
+  "plateau_factor": 0.5,
+  "plateau_patience": 3,
+  "min_lr": 1e-06
+}

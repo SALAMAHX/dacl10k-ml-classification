@@ -1,0 +1,23 @@
+{
+  "name": "seg7_tune_deeplab_adamw6e-5_dec10",
+  "split": "val",
+  "miou": 0.36092558109988876,
+  "mean_dice": 0.5123585172869269,
+  "mean_precision": 0.589889203639949,
+  "mean_recall": 0.4707873675827538,
+  "per_class_iou": {
+    "Crack": 0.2668,
+    "ACrack": 0.6262,
+    "Efflorescence": 0.4108,
+    "Rust": 0.3807,
+    "Cavity": 0.0968,
+    "Spalling": 0.3982,
+    "ExposedRebars": 0.3471
+  },
+  "parameters": 26679127,
+  "device": "cuda",
+  "best_epoch": 34,
+  "latency_ms": 5.53,
+  "fps": 180.8,
+  "peak_gpu_memory_mb": 1241.5
+}

@@ -1,0 +1,8 @@
+role,image,score_dinov2,labelled_share,miou_present_DINOv2-L/14 + UPerNet,miou_present_SegFormer-B2,miou_present_DeepLabV3+ R50,miou_present_U-Net R50
+success,dacl10k_v2_validation_0562,0.9638,0.2043,0.9638,0.9238,0.9396,0.9431
+success,dacl10k_v2_validation_0460,0.9596,0.5748,0.9596,0.927,0.911,0.9321
+success,dacl10k_v2_validation_0662,0.9316,0.0444,0.9316,0.9215,0.9354,0.8964
+failure,dacl10k_v2_validation_0791,0.0,0.0466,0.0,0.0,0.0,0.0
+failure,dacl10k_v2_validation_0195,0.0,0.0459,0.0,0.0413,0.0,0.0501
+failure,dacl10k_v2_validation_0203,0.0,0.0436,0.0,0.0,0.0,0.0
+thin-crack failure,dacl10k_v2_validation_0083,0.5021,0.1659,0.5021,0.3579,0.3426,0.4381

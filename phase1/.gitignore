@@ -1,0 +1,36 @@
+# machine-specific dataset path (copy configs/local.example.json -> configs/local.json)
+configs/local.json
+# environment and caches
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+# large generated files (rebuilt by the code)
+results/checkpoints/*.pt
+results/features/
+results/predictions/
+results/safety/
+# never commit the dataset
+*.jpg
+!results/**/*.jpg
+results/cache/
+results/yolo/
+*.pt
+
+# added in the 2026-11 audit (comments must be on their own line in .gitignore)
+# the DACL10K data (CC BY-NC 4.0) is read in place and never committed
+/dataset/
+# machine-specific dataset path
+configs/dataset/local.json
+.pytest_cache/
+*.tmp
+# smoke runs
+results/test_runs/
+# Ultralytics run folders and model weights: hashes are kept in results/archive/
+results/yolo/
+results/checkpoints/
+# raw cluster stdout stays on disk (evidence for GPU model and timings) but is not versioned
+results/logs/slurm-*.out
+
+# my own cluster account, user name and e-mail
+cluster/local_commands.md

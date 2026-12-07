@@ -21,7 +21,7 @@ Protocol: trained on all 6,935 train images; official val (975 images); 640 x 64
 | SegFormer-B2 BASE, BCE + Dice (ours) | B | — | 38.59 | 32.43 |
 | SegFormer-B2 E2, + clDice (ours, 3 seeds) | B | — | 37.83 | 33.39 |
 
-Protocol A: all train -> official val (975), 640x640, thr 0.5, 19 classes.
+Protocol A: all train -> official val (975), 640x640, thr 0.5, 19 classes. Exception: the published dacl10k baseline score 34.60 is the dacl-challenge development-leaderboard score (Flotzinger et al., WACVW 2024; Khan & Kromanis list it in their "Dev" column). Our reading of the challenge paper is that this leaderboard was scored on the held-out testdev split, not on the official validation split; the CSV files in this folder keep the label they were generated with.
 Protocol B: 90 % train -> our internal val (10 % of train), 768 grid, thr 0.5, 7 classes. Rows with different protocols are not directly comparable.
 
 ## Model and compute (NVIDIA RTX A6000)

@@ -4,7 +4,7 @@
 
 Creates 6 train + 4 validation synthetic images with polygons in a temporary folder, then runs: prepare_data -> dataset_stats -> train
 (U-Net, 2 optimizer steps, flip and zoom_flip_color, defect-aware crops, resume) -> evaluate -> failure_analysis -> inference_tta_thresholds
--> predict, and checks the configs. It verifies that the code runs end to end, not the reported numbers."""
+-> predict -> make_figures (from the committed results/), and checks the configs. It verifies that the code runs end to end, not the reported numbers."""
 import json, os, subprocess, sys, tempfile
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(ROOT))
@@ -54,6 +54,8 @@ def main():
         import pandas as pd
         c = pd.read_csv(t / "eval" / "comparison.csv"); assert len(c) == 2 and c.miou19.between(0, 1).all()
         assert len(pd.read_csv(runs / "unet_r50_s42" / "metrics.csv")) == 2, "resume did not add epoch 2"
+        run(env, "scripts/make_figures.py", "--out", str(t / "figs"))              # figures from the committed results/
+        assert len(list((t / "figs").glob("fig*.pdf"))) == 13
     import runpy
     for s in ("cropping_study", "inference_resolution"):                    # need DINOv2 checkpoints and the real data: import check only
         runpy.run_path(str(ROOT / "scripts" / f"{s}.py"), run_name="import_check")

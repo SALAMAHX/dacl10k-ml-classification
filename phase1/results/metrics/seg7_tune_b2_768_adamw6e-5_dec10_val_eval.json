@@ -1,0 +1,23 @@
+{
+  "name": "seg7_tune_b2_768_adamw6e-5_dec10",
+  "split": "val",
+  "miou": 0.40259463983196386,
+  "mean_dice": 0.552201833724871,
+  "mean_precision": 0.6218763316195249,
+  "mean_recall": 0.4988220861297294,
+  "per_class_iou": {
+    "Crack": 0.3196,
+    "ACrack": 0.6655,
+    "Efflorescence": 0.47,
+    "Rust": 0.4318,
+    "Cavity": 0.0766,
+    "Spalling": 0.448,
+    "ExposedRebars": 0.4066
+  },
+  "parameters": 24723911,
+  "device": "cuda",
+  "best_epoch": 32,
+  "latency_ms": 19.15,
+  "fps": 52.2,
+  "peak_gpu_memory_mb": 3716.8
+}

@@ -1,0 +1,13 @@
+check,count
+images without a JSON (excluding testdev),0
+JSON files without an image,0
+broken / unreadable JSON files,0
+images that fail to decode,0
+labeled images with zero polygons,71
+images with an EXIF rotation tag,12
+  ...whose JSON size matches only after rotating,10
+byte-identical duplicate files (one copy dropped),2
+test images with an identical visual fingerprint in train/val,3
+test images with a near-identical fingerprint (<= 4 of 64 bits),37
+files with the 'had_WConccor' flag,1219
+  ...of which actually contain a WConccor polygon,42

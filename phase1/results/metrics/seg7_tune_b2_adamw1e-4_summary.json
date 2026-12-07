@@ -1,0 +1,35 @@
+{
+  "name": "seg7_tune_b2_adamw1e-4",
+  "config": {
+    "task": "segmentation",
+    "classes": [
+      "Crack",
+      "ACrack",
+      "Efflorescence",
+      "Rust",
+      "Cavity",
+      "Spalling",
+      "ExposedRebars"
+    ],
+    "image_size": 512,
+    "batch_size": 8,
+    "seed": 42,
+    "num_workers": 4,
+    "augment": true,
+    "lr": 0.0001,
+    "warmup_epochs": 2,
+    "max_epochs": 40,
+    "dice_weight": 1.0,
+    "bce_weight": 0.0,
+    "name": "seg7_tune_b2_adamw1e-4",
+    "arch": "segformer",
+    "encoder": "mit_b2",
+    "optimizer": "adamw",
+    "weight_decay": 0.01
+  },
+  "device": "cuda",
+  "best_epoch": 39,
+  "best_val_miou": 0.3872390508157946,
+  "train_seconds": 5558.9,
+  "parameters": 24723911
+}

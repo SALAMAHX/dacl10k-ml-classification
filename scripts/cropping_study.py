@@ -1,4 +1,4 @@
-"""Cropping study report and its pre-registered decision rule (official validation split, threshold 0.5, final epoch, seed 42).
+"""Cropping study report and its predefined decision rule (official validation split, threshold 0.5, final epoch, seed 42).
 
   python scripts/cropping_study.py [--out results/cropping_study]
 
@@ -66,7 +66,7 @@ def main():
         deg = {"miou19_ok": bool(b["d_miou19"] >= RULE["min_d_miou19"]), "miou7_ok": bool(b["d_miou7"] >= RULE["min_d_miou7"]), "crack_ok": bool(b["d_crack_iou"] >= RULE["min_d_crack"])}
         dec = "PASS" if any(imp.values()) and all(deg.values()) else "FAIL"
         json.dump({"decision": dec, "improvement": imp, "no_degradation": deg, "rule": RULE, "differences_crops_minus_baseline": {k: float(v) for k, v in b.items()}},
-                  open(out / "decision.json", "w"), indent=1); print("decision (pre-registered rule):", dec)
+                  open(out / "decision.json", "w"), indent=1); print("decision (predefined rule):", dec)
     print("written", out)
 
 

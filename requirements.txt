@@ -9,8 +9,10 @@ timm==1.0.31
 numpy==2.4.6
 pandas==3.1.1
 scipy==1.17.1
+matplotlib==3.11.2        # scripts/make_figures.py, scripts/qualitative.py
 scikit-image==0.26.0
 opencv-python-headless==5.0.0.93
 joblib==1.6.0
 tqdm==4.70.1
 pyyaml==6.0.3
+# Stage 1 (phase1/) has its own requirements: phase1/requirements.txt (adds scikit-learn, Pillow, Ultralytics, ipykernel).

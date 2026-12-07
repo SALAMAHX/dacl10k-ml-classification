@@ -1,6 +1,6 @@
 # Higher-resolution and patch-based inference (thin cracks, small defects)
 
-Inference only: no training, no architectural change, the trained weights are used as they are. Pre-registered design (fixed before any result
+Inference only: no training, no architectural change, the trained weights are used as they are. Predefined design (fixed before any result
 is seen; every condition is reported, none is selected on the official val):
 
 Models: 19-class models only (standardized protocol: trained at 640 x 640 squash, h-flip + CutMix, no scale augmentation), fixed epoch 80:

@@ -1,0 +1,23 @@
+{
+  "name": "seg7_unet_resnet50",
+  "split": "val",
+  "miou": 0.33277100230347045,
+  "mean_dice": 0.48553344141762433,
+  "mean_precision": 0.5625148814741455,
+  "mean_recall": 0.433630041551815,
+  "per_class_iou": {
+    "Crack": 0.2429,
+    "ACrack": 0.5124,
+    "Efflorescence": 0.3746,
+    "Rust": 0.3832,
+    "Cavity": 0.0958,
+    "Spalling": 0.4038,
+    "ExposedRebars": 0.3168
+  },
+  "parameters": 32521975,
+  "device": "cuda",
+  "best_epoch": 30,
+  "latency_ms": 7.03,
+  "fps": 142.2,
+  "peak_gpu_memory_mb": 1463.6
+}

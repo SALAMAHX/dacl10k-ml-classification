@@ -1,0 +1,19 @@
+# dacl10k_ml_classification — Python 3.12
+# Install:  python -m pip install -r requirements.txt
+
+numpy>=2.0,<3
+pandas>=2.2,<4
+matplotlib>=3.9,<4
+pillow>=10.0,<13
+joblib>=1.4,<2          # parallel mask caching (src/seg_data.py)
+scikit-learn>=1.5,<2
+scikit-image>=0.24,<1      # HOG features
+torch>=2.5,<3
+torchvision>=0.20,<1
+ipykernel>=6.29,<8         # optional: run scripts/ cell by cell in VS Code
+
+# segmentation libraries
+segmentation-models-pytorch>=0.5,<1
+timm>=1.0,<2
+pytest>=8,<10
+ultralytics>=8.3,<9      # YOLO instance segmentation (AGPL-3.0)

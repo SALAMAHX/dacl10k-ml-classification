@@ -1,0 +1,23 @@
+{
+  "name": "yolo7_tune_adamw9e-4_bs32",
+  "split": "val",
+  "miou": 0.2583907760423903,
+  "mean_dice": 0.3866681584594561,
+  "mean_precision": 0.5326704704336043,
+  "mean_recall": 0.32851224656856814,
+  "per_class_iou": {
+    "Crack": 0.2607,
+    "ACrack": 0.4934,
+    "Efflorescence": 0.2612,
+    "Rust": 0.3453,
+    "Cavity": 0.058,
+    "Spalling": 0.3508,
+    "ExposedRebars": 0.0393
+  },
+  "parameters": 22364613,
+  "device": "cuda",
+  "conf": 0.25,
+  "peak_gpu_memory_mb": null,
+  "latency_ms": 11.63,
+  "fps": 86.0
+}

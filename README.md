@@ -1,13 +1,23 @@
 # Bridge-defect segmentation on DACL10K
 
-Master's research and ECE 9611 : multi-label semantic segmentation of concrete and steel bridge defects on [dacl10k](https://arxiv.org/abs/2309.00460) (v2), as the perception stage of an automated bridge-inspection system.
+Master's research and ECE 9611 course project: multi-label semantic segmentation of concrete and steel bridge defects on [dacl10k](https://arxiv.org/abs/2309.00460) (v2), as the perception stage of an automated bridge-inspection system.
+
+## Course context (ECE 9611)
+
+The project has two stages. Stage 1 is restored unchanged in [phase1/](phase1/README.md); stage 2 is the rest of this repository.
+
+| Stage | Commit | Split | What it contains |
+|---|---|---|---|
+| 1. Image-level classification and 7-class segmentation | `184e2e7` (10 Nov 2026), now in `phase1/` | official train → 85 % train / 15 % validation (seed 42); official validation (975 images) frozen as the **test** set | EDA, majority-class, logistic-regression and random-forest baselines on handcrafted features, ResNet-18 classifiers, a learning-rate sweep; 7-class U-Net, DeepLabV3+, SegFormer-B2/B5 and YOLO11m-seg with tuning runs, a selection rule and **one** locked test evaluation (5 Nov 2026) |
+| 2. 19-class benchmark and failure analysis (this page) | `b21754a` onwards | all 6,935 official train images for training; official validation (975 images) for checkpoint monitoring, threshold studies and all reported numbers | the results below |
+
+In stage 2 the official validation split is used for development, so it no longer serves as an untouched test set for the stage-2 models. Every stage-2 number below is a **validation** number. The only held-out test result of the project is the stage-1 locked evaluation (`phase1/docs/RESULTS_TABLE.md`, `phase1/docs/TEST_PROTOCOL.md`).
 
 ## Approach
 
 1. **Train on all 19 classes.**
-   - The previous version of this repository trained on 7 defect classes only, with the other 12 classes merged into background.
-   - No published dacl10k result uses that setup, so its numbers could not be compared with the literature. It also reported the official validation split as "test".
-   - That version is superseded. It remains in the git history.
+   - Stage 1 trained the segmentation models on 7 defect classes, with the other 12 classes merged into background.
+   - No published dacl10k result uses that setup, so its numbers cannot be compared with the literature. Stage 2 therefore uses all 19 classes and the published protocol.
 2. **Benchmark against published results.**
    - Four architectures are trained on all 19 classes under the published protocol.
    - Our DINOv2-L/14 + UPerNet reproduces the best published result: 49.01 % against 49.16 % mIoU.
@@ -17,9 +27,32 @@ Master's research and ECE 9611 : multi-label semantic segmentation of concrete a
    - The failure analysis below explains why: small regions and thin cracks.
 4. **End-to-end inspection system** on those 7 defects (next stage; see the end of this page).
 
-All numbers are on the official **validation** split (975 images). The test labels are not public, so no result here is a test result.
+All stage-2 numbers are on the official **validation** split (975 images). The official test labels are not public, so no stage-2 result is a test result.
 
-## Results: 19-class benchmark
+## Stage 1 (course phases): baselines, tuning, selection and the held-out test
+
+Restored unchanged in [phase1/](phase1/README.md) from commit `184e2e7`. Split: official train → 5,893 train / 1,041 validation (15 %, stratified on crack presence, seed 42); official validation (975 images) frozen as the test set. All models were tuned and selected on the 1,041-image validation set.
+
+**Image-level baselines: does the photo contain a Crack?** (`phase1/results/metrics/binary_comparison.csv`; threshold 0.5)
+
+| Model | Val F1 | Test F1 | Test ROC-AUC | Trained weights | Train time |
+|---|---|---|---|---|---|
+| Majority class | 0.000 | 0.000 | – | 0 | 0 s |
+| Logistic regression (HOG + edge features) | 0.390 | 0.405 | 0.596 | – | 0.2 s |
+| Random forest (same features) | 0.233 | 0.225 | 0.633 | – | 6.7 s |
+| ResNet-18, frozen backbone | 0.493 | 0.511 | 0.726 | 513 | 2.6 s |
+| **ResNet-18, fine-tuned, 224 px (selected)** | **0.529** | 0.528 | 0.749 | 11.2 M | 153 s |
+| ResNet-18, fine-tuned, 384 px + strong augmentation | 0.526 | 0.568 | 0.785 | 11.2 M | 1,662 s |
+
+- **Tuning (validation only):** learning rate for the frozen head ∈ {1e-3, 3e-4, 1e-4} and for fine-tuning ∈ {3e-4, 1e-4, 3e-5} (head ×10), with early stopping on validation F1 (the weights of the best validation-F1 epoch are kept). The rule "highest validation F1" was fixed in advance (`phase1/classification/README.md`; all runs in `phase1/results/metrics/binary_runs.csv`).
+- **Selection:** the 224-px fine-tuned model has the highest validation F1. The 384-px run is better on test, but choosing it for that reason would be test-set selection, so it was not chosen.
+
+**7-class segmentation** (`phase1/docs/`, `phase1/results/experiment_registry.csv`): U-Net, DeepLabV3+, SegFormer-B2/B4/B5 and YOLO11m-seg.
+- 41 runs: 4 baselines, 33 tuning runs (optimizer, learning rate, decoder learning rate, schedule, batch size 4–32, resolution 512/768, loss), and 4 seed repeats.
+- **Selection rule** (`phase1/docs/FINAL_SELECTION.md`): a tuned recipe replaces the baseline only if it beats it by more than the 3-seed standard deviation (0.0124 mIoU). This rule was written after the validation scores were known but before any test evaluation, as the document states.
+- **Held-out test:** run once, on 5 Nov 2026 (`phase1/docs/TEST_PROTOCOL.md`, `phase1/docs/RESULTS_TABLE.md`). The best validation model, SegFormer-B5, reached **test mIoU 0.414** (Dice 0.573) at original image size, against validation 0.445. The other four architectures were tested in the same single run.
+
+## Results: 19-class benchmark (stage 2, validation)
 
 **Architecture benchmark.** All 19 classes, threshold 0.5. mIoU 7 = the 7 defect classes, read from the same 19-class output.
 
@@ -30,8 +63,10 @@ All numbers are on the official **validation** split (975 images). The test labe
 | SegFormer-B2 | 42.31 | 42.11 | 38.80 | 65.5 / 51.5 | 27.4 M | 98 | 33.9 ms |
 | **DINOv2-L/14 + UPerNet** | **49.01** | **48.82** | **44.35** | 71.7 / 57.2 | 351.3 M | 1,370 | 54.3 ms |
 
-- **Reproductions:** our DINOv2-L/14 + UPerNet reaches 49.01 % against the published 49.16 % ([Khan & Kromanis 2026](https://doi.org/10.58286/33926)). Our SegFormer-B2 reaches 42.31 % against the published 42.17 %.
-- **Model differences:** every model is below DINOv2 at epoch 80 in a paired bootstrap. SegFormer-B2 is −6.71 points (95 % CI [−8.22, −5.19]). The best epoch is selected on the validation split, so epoch 80 is reported alongside it.
+- **Reproduction:** our DINOv2-L/14 + UPerNet reaches 49.01 % against the published 49.16 % ([Khan & Kromanis 2026](https://doi.org/10.58286/33926)), with the published recipe. Our SegFormer-B2 reaches 42.31 % against the published 42.17 %; it is a comparison, not a reproduction, because its learning rate and augmentation differ from the published recipe.
+- **Model differences:** every model is below DINOv2 at epoch 80 in a paired bootstrap. SegFormer-B2 is −6.71 points (95 % CI [−8.22, −5.19]).
+- **Best epoch vs epoch 80:** the best epoch is selected on this same validation split, so best-epoch scores are optimistic. Epoch 80 was fixed in advance and is the main number.
+- **Not a controlled comparison:** the models share the data, loss, input size, epochs and seed, but differ in learning rate, batch size, pretraining and augmentation (see Known issue). One seed per model. No hyperparameter search was run for the 19-class models; they use the published recipe.
 ## Results: the 7 defect classes
 
 IoU in %, epoch 80, threshold 0.5, from the 19-class models above:
@@ -69,12 +104,12 @@ IoU in %, epoch 80, threshold 0.5, from the 19-class models above:
 | Difference [95 % CI] | −0.49 [−1.66, +0.70] | **−1.05** [−3.01, +0.83] | +0.14 [−2.25, +2.66] | −1.28 [−3.21, +0.53] | **+2.93** |
 
 - **Decision: FAIL.** Thin-crack recall improved, but mIoU 7 fell by more than the 0.5-point tolerance.
-- As pre-registered, seeds 43 and 44 and the random-crop control were therefore not run.
+- As the predefined rule specified, seeds 43 and 44 and the random-crop control were therefore not run.
 
 Full tables are in [results/](results/README.md). The comparison with the published numbers under the same inference conditions is in [results/comparison_with_published.csv](results/comparison_with_published.csv). Figures are in [figures/](figures/).
 
-![Per-class IoU](figures/per_class_iou.png)
-![Small-defect detection](figures/size_detection_7defects.png)
+![Per-class IoU](figures/fig05_per_class_iou.png)
+![Small-defect detection](figures/fig07_defect_size_detection_7classes.png)
 
 ## Known issue: augmentation of five runs
 
@@ -133,9 +168,10 @@ configs/cropping_study/   matched baseline, defect-aware crops, random-crop cont
 configs/checkpoints.yaml  the evaluated checkpoints (paths relative to $DACL_RUNS)
 data/                     how to obtain the dataset (nothing else is committed)
 src/                      data.py, models.py, losses.py, metrics.py, evaluation.py, paths.py
-scripts/                  entry points (below) and smoke_test.py
-results/                  reported tables (CSV / JSON / Markdown) and training logs
-figures/                  final figures (PDF; PNG previews)
+scripts/                  entry points (below), make_figures.py, qualitative.py and smoke_test.py
+results/                  reported tables (CSV / JSON / Markdown), training logs, qualitative selection
+figures/                  fig01-fig14 (PDF + PNG; fig11 JPEG), all drawn by scripts/make_figures.py and scripts/qualitative.py
+phase1/                   stage 1, unchanged from commit 184e2e7: classification baselines, 7-class segmentation, tuning, locked test
 ```
 
 ## Installation
@@ -179,8 +215,21 @@ python scripts/train.py --config configs/cropping_study/defect_crops.yaml
 python scripts/cropping_study.py                            # -> results/cropping_study (+ decision.json)
 python scripts/inference_tta_thresholds.py --keys crop_baseline,crop_defect --out results/cropping_study/tta_thresholds
 
+# 4. figures (fig01-fig10, fig12-fig14 from results/, CPU, ~1 min; fig11 needs the checkpoints and the cache, GPU, ~2 min)
+python scripts/make_figures.py
+python scripts/qualitative.py
+
 # interrupted training: add --resume; quick check: --n_train 32 --n_val 8 --epochs 1 --max_steps 2 --name test
 ```
+
+**Run order and runtime.**
+1. Set up: install, then `scripts/smoke_test.py` (about 2–3 min on CPU).
+2. Data: `prepare_data.py --download` (download time depends on the connection; the cache needs about 23 GB).
+3. Training: about 25 h for DINOv2, then 3.4–5.5 h for each other model, plus 2 × 3.3 h for the cropping arms, on one RTX A6000.
+4. Evaluation and analysis scripts: about 1–2 h in total on the GPU.
+5. Figures.
+
+Only steps 1 and 5 (`make_figures.py`) run without the checkpoints. Stage 1 has its own commands in [phase1/README.md](phase1/README.md).
 
 Segment new images:
 
@@ -230,3 +279,27 @@ Pretrained weights are downloaded by the libraries on first use. None is stored 
 - E. Xie et al. SegFormer. NeurIPS 2021.
 - S. Yun et al. CutMix. ICCV 2019.
 - S. Shit et al. clDice. CVPR 2021.
+
+## ECE 9611 requirement map
+
+| Requirement | Where |
+|---|---|
+| Problem, dataset, licence | this page; [data/README.md](data/README.md) |
+| EDA, frozen split, preprocessing fitted on train | `phase1/classification/scripts/01_eda.py`, `phase1/results/metrics/eda_summary.csv`, `splits.csv`; stage 2: `scripts/dataset_stats.py`, fig01, fig02 |
+| Baselines and two or more tree models | majority class, logistic regression, random forest (`phase1/classification/scripts/02_classical_ml.py`). **Only one tree model exists.** |
+| CNN / deep models | ResNet-18 (phase1); U-Net, DeepLabV3+, SegFormer, YOLO11m-seg (phase1); U-Net, DeepLabV3+, SegFormer-B2, DINOv2-L/14 + UPerNet (stage 2) |
+| Parameters, training and inference time, seed | tables above; `phase1/docs/RESULTS_TABLE.md`; `results/benchmark/metrics.json` |
+| HPO on validation only | ResNet-18 learning-rate sweep; 33 tuning runs for the 7-class models (`phase1/results/experiment_registry.csv`). No search for the 19-class models. |
+| Model selection on validation | `phase1/classification/README.md`, `phase1/docs/FINAL_SELECTION.md` |
+| One evaluation on the held-out test set | `phase1/docs/TEST_PROTOCOL.md`, `phase1/docs/RESULTS_TABLE.md` (5 Nov 2026) |
+| Uncertainty | 3 seeds for SegFormer-B2/B5 (phase1); paired image bootstrap intervals (stage 2) |
+| Failure analysis | `phase1` README section 6; `results/failure_analysis/`, fig07, fig09, fig11 |
+| Checkpoints, configuration, preprocessing state | configs in `configs/` and `phase1/configs/`; the checkpoints are not in git (size and licence); SHA-256 hashes of the stage-1 checkpoints are in `phase1/results/experiment_registry.csv` |
+| Smoke test | `python scripts/smoke_test.py` |
+| Figures from code | `scripts/make_figures.py`, `scripts/qualitative.py` |
+
+Submission: the final commit hash is the one recorded with the course submission (`git log -1`).
+
+## Use of generative AI
+
+Generative-AI assistants (Anthropic Claude, used through Claude Code) gave substantial help: writing and refactoring code, launching and monitoring training and evaluation runs, checking reported numbers against the result files, and drafting and editing documentation. The author reviewed this work and is responsible for it. Every reported number is read from the result files in `results/`, which the scripts in `scripts/` produce.
