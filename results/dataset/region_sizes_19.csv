@@ -1,0 +1,153 @@
+split,class,size_bin,regions,share_of_class_regions
+train,Crack,< 0.05 %,195,0.063601
+train,Crack,0.05-0.5 %,1563,0.509785
+train,Crack,0.5-5 %,1270,0.41422
+train,Crack,>= 5 %,38,0.012394
+train,ACrack,< 0.05 %,0,0.0
+train,ACrack,0.05-0.5 %,13,0.034853
+train,ACrack,0.5-5 %,89,0.238606
+train,ACrack,>= 5 %,271,0.726542
+train,Wetspot,< 0.05 %,7,0.004933
+train,Wetspot,0.05-0.5 %,138,0.097252
+train,Wetspot,0.5-5 %,529,0.372798
+train,Wetspot,>= 5 %,745,0.525018
+train,Efflorescence,< 0.05 %,183,0.054578
+train,Efflorescence,0.05-0.5 %,1033,0.308082
+train,Efflorescence,0.5-5 %,1478,0.440799
+train,Efflorescence,>= 5 %,659,0.19654
+train,Rust,< 0.05 %,3700,0.304201
+train,Rust,0.05-0.5 %,5146,0.423086
+train,Rust,0.5-5 %,2593,0.213188
+train,Rust,>= 5 %,724,0.059525
+train,Rockpocket,< 0.05 %,10,0.019231
+train,Rockpocket,0.05-0.5 %,168,0.323077
+train,Rockpocket,0.5-5 %,251,0.482692
+train,Rockpocket,>= 5 %,91,0.175
+train,Hollowareas,< 0.05 %,0,0.0
+train,Hollowareas,0.05-0.5 %,37,0.027967
+train,Hollowareas,0.5-5 %,393,0.297052
+train,Hollowareas,>= 5 %,893,0.674981
+train,Cavity,< 0.05 %,5526,0.687057
+train,Cavity,0.05-0.5 %,1940,0.241204
+train,Cavity,0.5-5 %,378,0.046997
+train,Cavity,>= 5 %,199,0.024742
+train,Spalling,< 0.05 %,863,0.103888
+train,Spalling,0.05-0.5 %,3576,0.43048
+train,Spalling,0.5-5 %,2953,0.355483
+train,Spalling,>= 5 %,915,0.110148
+train,Graffiti,< 0.05 %,90,0.048833
+train,Graffiti,0.05-0.5 %,494,0.268041
+train,Graffiti,0.5-5 %,729,0.395551
+train,Graffiti,>= 5 %,530,0.287575
+train,Weathering,< 0.05 %,57,0.01453
+train,Weathering,0.05-0.5 %,338,0.086159
+train,Weathering,0.5-5 %,1009,0.257201
+train,Weathering,>= 5 %,2519,0.642111
+train,Restformwork,< 0.05 %,9,0.010727
+train,Restformwork,0.05-0.5 %,159,0.189511
+train,Restformwork,0.5-5 %,565,0.673421
+train,Restformwork,>= 5 %,106,0.126341
+train,ExposedRebars,< 0.05 %,328,0.192714
+train,ExposedRebars,0.05-0.5 %,954,0.560517
+train,ExposedRebars,0.5-5 %,388,0.227967
+train,ExposedRebars,>= 5 %,32,0.018801
+train,Bearing,< 0.05 %,168,0.162949
+train,Bearing,0.05-0.5 %,247,0.239573
+train,Bearing,0.5-5 %,258,0.250242
+train,Bearing,>= 5 %,358,0.347236
+train,EJoint,< 0.05 %,1,0.002252
+train,EJoint,0.05-0.5 %,20,0.045045
+train,EJoint,0.5-5 %,131,0.295045
+train,EJoint,>= 5 %,292,0.657658
+train,Drainage,< 0.05 %,333,0.241655
+train,Drainage,0.05-0.5 %,331,0.240203
+train,Drainage,0.5-5 %,376,0.272859
+train,Drainage,>= 5 %,338,0.245283
+train,PEquipment,< 0.05 %,11,0.006824
+train,PEquipment,0.05-0.5 %,126,0.078164
+train,PEquipment,0.5-5 %,496,0.307692
+train,PEquipment,>= 5 %,979,0.60732
+train,JTape,< 0.05 %,10,0.011086
+train,JTape,0.05-0.5 %,131,0.145233
+train,JTape,0.5-5 %,605,0.670732
+train,JTape,>= 5 %,156,0.172949
+train,WConccor,< 0.05 %,2,0.005587
+train,WConccor,0.05-0.5 %,51,0.142458
+train,WConccor,0.5-5 %,164,0.458101
+train,WConccor,>= 5 %,141,0.393855
+official val,Crack,< 0.05 %,37,0.08114
+official val,Crack,0.05-0.5 %,241,0.528509
+official val,Crack,0.5-5 %,172,0.377193
+official val,Crack,>= 5 %,6,0.013158
+official val,ACrack,< 0.05 %,0,0.0
+official val,ACrack,0.05-0.5 %,1,0.021277
+official val,ACrack,0.5-5 %,10,0.212766
+official val,ACrack,>= 5 %,36,0.765957
+official val,Wetspot,< 0.05 %,12,0.055046
+official val,Wetspot,0.05-0.5 %,20,0.091743
+official val,Wetspot,0.5-5 %,73,0.334862
+official val,Wetspot,>= 5 %,113,0.518349
+official val,Efflorescence,< 0.05 %,31,0.062249
+official val,Efflorescence,0.05-0.5 %,151,0.303213
+official val,Efflorescence,0.5-5 %,230,0.461847
+official val,Efflorescence,>= 5 %,86,0.172691
+official val,Rust,< 0.05 %,560,0.315138
+official val,Rust,0.05-0.5 %,749,0.421497
+official val,Rust,0.5-5 %,374,0.210467
+official val,Rust,>= 5 %,94,0.052898
+official val,Rockpocket,< 0.05 %,0,0.0
+official val,Rockpocket,0.05-0.5 %,36,0.395604
+official val,Rockpocket,0.5-5 %,42,0.461538
+official val,Rockpocket,>= 5 %,13,0.142857
+official val,Hollowareas,< 0.05 %,0,0.0
+official val,Hollowareas,0.05-0.5 %,5,0.025907
+official val,Hollowareas,0.5-5 %,53,0.274611
+official val,Hollowareas,>= 5 %,135,0.699482
+official val,Cavity,< 0.05 %,767,0.671041
+official val,Cavity,0.05-0.5 %,284,0.248469
+official val,Cavity,0.5-5 %,67,0.058618
+official val,Cavity,>= 5 %,25,0.021872
+official val,Spalling,< 0.05 %,172,0.125456
+official val,Spalling,0.05-0.5 %,601,0.438366
+official val,Spalling,0.5-5 %,468,0.341357
+official val,Spalling,>= 5 %,130,0.094821
+official val,Graffiti,< 0.05 %,5,0.015924
+official val,Graffiti,0.05-0.5 %,78,0.248408
+official val,Graffiti,0.5-5 %,121,0.38535
+official val,Graffiti,>= 5 %,110,0.350318
+official val,Weathering,< 0.05 %,10,0.017889
+official val,Weathering,0.05-0.5 %,39,0.069767
+official val,Weathering,0.5-5 %,161,0.288014
+official val,Weathering,>= 5 %,349,0.624329
+official val,Restformwork,< 0.05 %,7,0.041916
+official val,Restformwork,0.05-0.5 %,31,0.185629
+official val,Restformwork,0.5-5 %,103,0.616766
+official val,Restformwork,>= 5 %,26,0.155689
+official val,ExposedRebars,< 0.05 %,69,0.285124
+official val,ExposedRebars,0.05-0.5 %,124,0.512397
+official val,ExposedRebars,0.5-5 %,48,0.198347
+official val,ExposedRebars,>= 5 %,1,0.004132
+official val,Bearing,< 0.05 %,31,0.194969
+official val,Bearing,0.05-0.5 %,38,0.238994
+official val,Bearing,0.5-5 %,35,0.220126
+official val,Bearing,>= 5 %,55,0.345912
+official val,EJoint,< 0.05 %,0,0.0
+official val,EJoint,0.05-0.5 %,2,0.035714
+official val,EJoint,0.5-5 %,19,0.339286
+official val,EJoint,>= 5 %,35,0.625
+official val,Drainage,< 0.05 %,83,0.340164
+official val,Drainage,0.05-0.5 %,58,0.237705
+official val,Drainage,0.5-5 %,56,0.229508
+official val,Drainage,>= 5 %,47,0.192623
+official val,PEquipment,< 0.05 %,0,0.0
+official val,PEquipment,0.05-0.5 %,22,0.104265
+official val,PEquipment,0.5-5 %,64,0.303318
+official val,PEquipment,>= 5 %,125,0.592417
+official val,JTape,< 0.05 %,4,0.026316
+official val,JTape,0.05-0.5 %,20,0.131579
+official val,JTape,0.5-5 %,100,0.657895
+official val,JTape,>= 5 %,28,0.184211
+official val,WConccor,< 0.05 %,5,0.098039
+official val,WConccor,0.05-0.5 %,3,0.058824
+official val,WConccor,0.5-5 %,21,0.411765
+official val,WConccor,>= 5 %,22,0.431373

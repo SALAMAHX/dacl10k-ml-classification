@@ -1,9 +1,0 @@
-== binary_finetune_lr3e-5_384px_strongaug | task=binary strategy=finetune device=mps | train=5893 val=1041 | trainable params=11,177,025
-epoch  1 | train loss 0.8988 acc 0.676 | val loss 0.8975 acc 0.708 F1 0.500 | 330s
-epoch  2 | train loss 0.7668 acc 0.745 | val loss 0.9112 acc 0.641 F1 0.493 | 79s
-epoch  3 | train loss 0.6695 acc 0.786 | val loss 0.9367 acc 0.744 F1 0.526 | 234s
-epoch  4 | train loss 0.5804 acc 0.829 | val loss 0.9776 acc 0.754 F1 0.513 | 438s
-epoch  5 | train loss 0.4804 acc 0.864 | val loss 1.0373 acc 0.660 F1 0.512 | 142s
-epoch  6 | train loss 0.4040 acc 0.891 | val loss 1.0901 acc 0.729 F1 0.524 | 439s
-early stopping: no val-F1 improvement for 3 epochs
-done: best epoch 3, val F1 0.526, 1662s

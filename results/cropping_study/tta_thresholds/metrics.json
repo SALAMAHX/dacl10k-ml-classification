@@ -1,0 +1,31 @@
+{
+ "n_images": 975,
+ "models": {
+  "Matched baseline (+10 epochs), seed 42": {
+   "run": "augstudy19_baseline_hflip_cutmix_s42__20261204_131226",
+   "checkpoint": "final_ep010.pt",
+   "epoch": 10,
+   "log_check_19 classes": {
+    "computed": 0.4851250763805498,
+    "training_log": 0.48512504530763995
+   },
+   "log_check_7 defect classes": {
+    "computed": 0.43576287643471223,
+    "training_log": 0.43576265315968987
+   }
+  },
+  "Defect-aware crops (+10 epochs), seed 42": {
+   "run": "augstudy19_defect_aware_native_crops_s42__20261204_162925",
+   "checkpoint": "final_ep010.pt",
+   "epoch": 10,
+   "log_check_19 classes": {
+    "computed": 0.48026066887402463,
+    "training_log": 0.4802609170293257
+   },
+   "log_check_7 defect classes": {
+    "computed": 0.42527893685640744,
+    "training_log": 0.4252790112754013
+   }
+  }
+ }
+}

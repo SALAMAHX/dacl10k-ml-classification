@@ -1,0 +1,17 @@
+# DINOv2-L/14 + UPerNet, reproduction of Khan & Kromanis (2026): 80 epochs, all 19 classes, official train -> official validation.
+# Reported: 49.01 % mIoU 19 at the best epoch (71) and 48.82 % at epoch 80 (published: 49.16 %).
+name: dinov2_l_upernet
+model: dinov2_l_upernet
+aug: flip                 # horizontal flip p 0.5 ...
+cutmix: 0.5               # ... + CutMix p 0.5 (the published recipe)
+epochs: 80
+bs: 8
+accum: 4                  # effective batch 32
+lr: 2.0e-5                # encoder; decoder 10x
+dec_lr_factor: 10
+wd: 0.01
+warmup: 1500
+warmup_start: 0.1
+seed: 42
+save_best: 1
+eval_bs: 4

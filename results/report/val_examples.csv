@@ -1,6 +1,0 @@
-case,stem,rule,classes_present
-missed_crack,dacl10k_v2_train_3531,largest missed Crack area among photos with 3000+ Crack pixels and under 10% recall,Crack
-false_positive,dacl10k_v2_train_6926,most false-alarm pixels in classes that are absent from the photo,ACrack
-poor_boundary,dacl10k_v2_train_1961,most edge-band error pixels among photos whose errors are 50%+ edge misplacement,"Efflorescence, Rust, Spalling"
-cavity,dacl10k_v2_train_2283,photo with the largest ground-truth Cavity area (the weakest class),"Efflorescence, Cavity"
-good,dacl10k_v2_train_2824,"highest mean IoU over the classes present, among photos with 2+ classes","ACrack, Efflorescence"

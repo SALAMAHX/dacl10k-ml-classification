@@ -1,0 +1,37 @@
+{
+ "decision": "FAIL",
+ "improvement": {
+  "a_miou19_ci_above_0": false,
+  "b_small_regions": false,
+  "c_thin_crack_recall": true
+ },
+ "no_degradation": {
+  "miou19_ok": true,
+  "miou7_ok": false,
+  "crack_ok": true
+ },
+ "rule": {
+  "min_gain_small": 0.02,
+  "min_gain_thin": 0.02,
+  "min_d_miou19": -0.005,
+  "min_d_miou7": -0.005,
+  "min_d_crack": -0.01
+ },
+ "rule_text": " (fixed on 4 Dec 2026 before any result; crops minus matched baseline, seed 42, official val, threshold 0.5, final epoch):\n  improvement  = any of  (a) mIoU 19 gain with paired-bootstrap 95 % CI lower bound > 0\n                         (b) small-region detection (7 defect classes, < 0.05 % of the image, 2-px tol.) gain >= +2.0 points with CI lower bound > 0\n                         (c) thin-crack centre-line recall (<= 3 px, 2-px tol.) gain >= +2.0 points\n  no unacceptable degradation = mIoU 19 change >= -0.5 points AND mIoU 7 change >= -0.5 points AND Crack IoU change >= -1.0 point\n  PASS = improvement AND no unacceptable degradation.",
+ "differences_crops_minus_baseline": {
+  "d_miou19": -0.00486,
+  "ci19_lo": -0.01663,
+  "ci19_hi": 0.00705,
+  "d_miou7": -0.01048,
+  "ci7_lo": -0.03013,
+  "ci7_hi": 0.00828,
+  "d_crack_iou": 0.00144,
+  "crack_ci_lo": -0.02247,
+  "crack_ci_hi": 0.02663,
+  "d_small_regions_detected": -0.01284,
+  "small_ci_lo": -0.03208,
+  "small_ci_hi": 0.00531,
+  "d_thin_crack_recall": 0.0293
+ },
+ "decided": "2026-12-04 20:10:05"
+}

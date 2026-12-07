@@ -1,0 +1,105 @@
+model,classes,tta,class,iou_at_0.5,precision_at_0.5,recall_at_0.5,oracle_tau,iou_oracle_tau,iou_crossfit_tau
+"Matched baseline (+10 epochs), seed 42",19 classes,none,Crack,0.3379,0.54878,0.4679,0.35,0.33828,0.33646
+"Matched baseline (+10 epochs), seed 42",19 classes,none,ACrack,0.56141,0.75637,0.68534,0.26,0.56261,0.55619
+"Matched baseline (+10 epochs), seed 42",19 classes,none,Wetspot,0.28801,0.58901,0.36045,0.02,0.29784,0.29544
+"Matched baseline (+10 epochs), seed 42",19 classes,none,Efflorescence,0.41533,0.71911,0.49576,0.07,0.42305,0.42136
+"Matched baseline (+10 epochs), seed 42",19 classes,none,Rust,0.47465,0.75419,0.56151,0.11,0.48132,0.47927
+"Matched baseline (+10 epochs), seed 42",19 classes,none,Rockpocket,0.15808,0.35129,0.22326,0.05,0.15887,0.15258
+"Matched baseline (+10 epochs), seed 42",19 classes,none,Hollowareas,0.64711,0.82601,0.74924,0.41,0.64746,0.64522
+"Matched baseline (+10 epochs), seed 42",19 classes,none,Cavity,0.25082,0.50369,0.33315,0.03,0.25827,0.2397
+"Matched baseline (+10 epochs), seed 42",19 classes,none,Spalling,0.45445,0.67108,0.58468,0.48,0.45446,0.45146
+"Matched baseline (+10 epochs), seed 42",19 classes,none,Graffiti,0.65711,0.87177,0.72741,0.21,0.65932,0.65041
+"Matched baseline (+10 epochs), seed 42",19 classes,none,Weathering,0.4405,0.66302,0.56757,0.15,0.44988,0.44807
+"Matched baseline (+10 epochs), seed 42",19 classes,none,Restformwork,0.37895,0.65271,0.47465,0.76,0.3796,0.37476
+"Matched baseline (+10 epochs), seed 42",19 classes,none,ExposedRebars,0.55579,0.70493,0.72429,0.59,0.55609,0.55232
+"Matched baseline (+10 epochs), seed 42",19 classes,none,Bearing,0.767,0.86631,0.86997,0.97,0.77468,0.76667
+"Matched baseline (+10 epochs), seed 42",19 classes,none,EJoint,0.72163,0.82477,0.85231,0.08,0.72372,0.71759
+"Matched baseline (+10 epochs), seed 42",19 classes,none,Drainage,0.73525,0.81326,0.88459,0.99,0.73682,0.73274
+"Matched baseline (+10 epochs), seed 42",19 classes,none,PEquipment,0.77848,0.88052,0.87043,0.88,0.78203,0.77924
+"Matched baseline (+10 epochs), seed 42",19 classes,none,JTape,0.50442,0.73023,0.61995,0.41,0.50451,0.50014
+"Matched baseline (+10 epochs), seed 42",19 classes,none,WConccor,0.0905,0.34671,0.1091,0.01,0.10708,0.10649
+"Matched baseline (+10 epochs), seed 42",19 classes,hflip,Crack,0.33856,0.56498,0.45793,0.43,0.34746,0.3466
+"Matched baseline (+10 epochs), seed 42",19 classes,hflip,ACrack,0.58765,0.80557,0.68478,0.51,0.5885,0.58411
+"Matched baseline (+10 epochs), seed 42",19 classes,hflip,Wetspot,0.26973,0.62998,0.3205,0.15,0.32517,0.32293
+"Matched baseline (+10 epochs), seed 42",19 classes,hflip,Efflorescence,0.41852,0.75126,0.48584,0.18,0.4268,0.42063
+"Matched baseline (+10 epochs), seed 42",19 classes,hflip,Rust,0.4751,0.7561,0.5611,0.19,0.48002,0.47764
+"Matched baseline (+10 epochs), seed 42",19 classes,hflip,Rockpocket,0.18097,0.57836,0.20847,0.5,0.18097,0.16592
+"Matched baseline (+10 epochs), seed 42",19 classes,hflip,Hollowareas,0.66444,0.85028,0.75248,0.5,0.66444,0.65784
+"Matched baseline (+10 epochs), seed 42",19 classes,hflip,Cavity,0.24395,0.51741,0.31581,0.19,0.2511,0.2321
+"Matched baseline (+10 epochs), seed 42",19 classes,hflip,Spalling,0.46145,0.68732,0.58407,0.49,0.46152,0.45832
+"Matched baseline (+10 epochs), seed 42",19 classes,hflip,Graffiti,0.65241,0.87905,0.71675,0.33,0.65446,0.64153
+"Matched baseline (+10 epochs), seed 42",19 classes,hflip,Weathering,0.44164,0.67072,0.5639,0.17,0.4517,0.44813
+"Matched baseline (+10 epochs), seed 42",19 classes,hflip,Restformwork,0.38289,0.68014,0.46698,0.47,0.38563,0.37692
+"Matched baseline (+10 epochs), seed 42",19 classes,hflip,ExposedRebars,0.55477,0.71001,0.7173,0.44,0.56025,0.55396
+"Matched baseline (+10 epochs), seed 42",19 classes,hflip,Bearing,0.77571,0.87563,0.87176,0.94,0.78288,0.77516
+"Matched baseline (+10 epochs), seed 42",19 classes,hflip,EJoint,0.72009,0.82668,0.84814,0.5,0.72009,0.70909
+"Matched baseline (+10 epochs), seed 42",19 classes,hflip,Drainage,0.74406,0.82797,0.88012,0.5,0.74406,0.73982
+"Matched baseline (+10 epochs), seed 42",19 classes,hflip,PEquipment,0.78027,0.88411,0.86917,0.75,0.78239,0.77732
+"Matched baseline (+10 epochs), seed 42",19 classes,hflip,JTape,0.4981,0.74125,0.60293,0.5,0.4981,0.49294
+"Matched baseline (+10 epochs), seed 42",19 classes,hflip,WConccor,0.07688,0.33257,0.0909,0.01,0.10446,0.10194
+"Matched baseline (+10 epochs), seed 42",7 defect classes,none,Crack,0.3379,0.54878,0.4679,0.35,0.33828,0.33646
+"Matched baseline (+10 epochs), seed 42",7 defect classes,none,ACrack,0.56141,0.75637,0.68534,0.26,0.56261,0.55619
+"Matched baseline (+10 epochs), seed 42",7 defect classes,none,Efflorescence,0.41533,0.71911,0.49576,0.07,0.42305,0.42136
+"Matched baseline (+10 epochs), seed 42",7 defect classes,none,Rust,0.47465,0.75419,0.56151,0.11,0.48132,0.47927
+"Matched baseline (+10 epochs), seed 42",7 defect classes,none,Cavity,0.25082,0.50369,0.33315,0.03,0.25827,0.2397
+"Matched baseline (+10 epochs), seed 42",7 defect classes,none,Spalling,0.45445,0.67108,0.58468,0.48,0.45446,0.45146
+"Matched baseline (+10 epochs), seed 42",7 defect classes,none,ExposedRebars,0.55579,0.70493,0.72429,0.59,0.55609,0.55232
+"Matched baseline (+10 epochs), seed 42",7 defect classes,hflip,Crack,0.33856,0.56498,0.45793,0.43,0.34746,0.3466
+"Matched baseline (+10 epochs), seed 42",7 defect classes,hflip,ACrack,0.58765,0.80557,0.68478,0.51,0.5885,0.58411
+"Matched baseline (+10 epochs), seed 42",7 defect classes,hflip,Efflorescence,0.41852,0.75126,0.48584,0.18,0.4268,0.42063
+"Matched baseline (+10 epochs), seed 42",7 defect classes,hflip,Rust,0.4751,0.7561,0.5611,0.19,0.48002,0.47764
+"Matched baseline (+10 epochs), seed 42",7 defect classes,hflip,Cavity,0.24395,0.51741,0.31581,0.19,0.2511,0.2321
+"Matched baseline (+10 epochs), seed 42",7 defect classes,hflip,Spalling,0.46145,0.68732,0.58407,0.49,0.46152,0.45832
+"Matched baseline (+10 epochs), seed 42",7 defect classes,hflip,ExposedRebars,0.55477,0.71001,0.7173,0.44,0.56025,0.55396
+"Defect-aware crops (+10 epochs), seed 42",19 classes,none,Crack,0.33934,0.52563,0.48914,0.43,0.33952,0.33534
+"Defect-aware crops (+10 epochs), seed 42",19 classes,none,ACrack,0.54452,0.67847,0.73391,0.84,0.55212,0.5376
+"Defect-aware crops (+10 epochs), seed 42",19 classes,none,Wetspot,0.28838,0.56463,0.37084,0.23,0.29001,0.28505
+"Defect-aware crops (+10 epochs), seed 42",19 classes,none,Efflorescence,0.41002,0.71241,0.49134,0.11,0.4186,0.41633
+"Defect-aware crops (+10 epochs), seed 42",19 classes,none,Rust,0.48681,0.74855,0.58198,0.11,0.49813,0.48956
+"Defect-aware crops (+10 epochs), seed 42",19 classes,none,Rockpocket,0.17933,0.37856,0.25414,0.02,0.18911,0.18719
+"Defect-aware crops (+10 epochs), seed 42",19 classes,none,Hollowareas,0.62889,0.79354,0.75192,0.57,0.62905,0.62499
+"Defect-aware crops (+10 epochs), seed 42",19 classes,none,Cavity,0.19688,0.43027,0.26631,0.01,0.20574,0.1875
+"Defect-aware crops (+10 epochs), seed 42",19 classes,none,Spalling,0.47887,0.67966,0.61845,0.61,0.47926,0.4777
+"Defect-aware crops (+10 epochs), seed 42",19 classes,none,Graffiti,0.64563,0.85244,0.72686,0.7,0.64709,0.63387
+"Defect-aware crops (+10 epochs), seed 42",19 classes,none,Weathering,0.41493,0.65264,0.53253,0.08,0.43564,0.43332
+"Defect-aware crops (+10 epochs), seed 42",19 classes,none,Restformwork,0.39791,0.66642,0.49687,0.11,0.39999,0.39615
+"Defect-aware crops (+10 epochs), seed 42",19 classes,none,ExposedRebars,0.52051,0.67712,0.69235,0.51,0.52057,0.51628
+"Defect-aware crops (+10 epochs), seed 42",19 classes,none,Bearing,0.78679,0.89788,0.86412,0.64,0.78706,0.7846
+"Defect-aware crops (+10 epochs), seed 42",19 classes,none,EJoint,0.7382,0.82099,0.87982,0.95,0.7446,0.73254
+"Defect-aware crops (+10 epochs), seed 42",19 classes,none,Drainage,0.70855,0.79427,0.86782,0.88,0.70911,0.69912
+"Defect-aware crops (+10 epochs), seed 42",19 classes,none,PEquipment,0.78728,0.88148,0.88048,0.87,0.79365,0.79171
+"Defect-aware crops (+10 epochs), seed 42",19 classes,none,JTape,0.49068,0.73872,0.59372,0.23,0.4912,0.48733
+"Defect-aware crops (+10 epochs), seed 42",19 classes,none,WConccor,0.08145,0.31607,0.09887,0.01,0.10053,0.09453
+"Defect-aware crops (+10 epochs), seed 42",19 classes,hflip,Crack,0.34155,0.54908,0.47469,0.46,0.34521,0.34235
+"Defect-aware crops (+10 epochs), seed 42",19 classes,hflip,ACrack,0.54068,0.68528,0.71929,0.83,0.54459,0.52869
+"Defect-aware crops (+10 epochs), seed 42",19 classes,hflip,Wetspot,0.29599,0.61841,0.36213,0.37,0.31216,0.29827
+"Defect-aware crops (+10 epochs), seed 42",19 classes,hflip,Efflorescence,0.4078,0.73149,0.47959,0.18,0.43403,0.4326
+"Defect-aware crops (+10 epochs), seed 42",19 classes,hflip,Rust,0.50275,0.75531,0.60056,0.27,0.51231,0.50714
+"Defect-aware crops (+10 epochs), seed 42",19 classes,hflip,Rockpocket,0.1781,0.48071,0.22053,0.06,0.19145,0.18208
+"Defect-aware crops (+10 epochs), seed 42",19 classes,hflip,Hollowareas,0.63761,0.81501,0.7455,0.46,0.64195,0.63505
+"Defect-aware crops (+10 epochs), seed 42",19 classes,hflip,Cavity,0.20505,0.4558,0.27152,0.01,0.22587,0.19663
+"Defect-aware crops (+10 epochs), seed 42",19 classes,hflip,Spalling,0.48392,0.69315,0.61585,0.51,0.48419,0.48091
+"Defect-aware crops (+10 epochs), seed 42",19 classes,hflip,Graffiti,0.64826,0.86318,0.7225,0.45,0.6508,0.63799
+"Defect-aware crops (+10 epochs), seed 42",19 classes,hflip,Weathering,0.42165,0.66511,0.53529,0.12,0.44071,0.4383
+"Defect-aware crops (+10 epochs), seed 42",19 classes,hflip,Restformwork,0.40467,0.70768,0.4859,0.5,0.40467,0.3983
+"Defect-aware crops (+10 epochs), seed 42",19 classes,hflip,ExposedRebars,0.52274,0.68103,0.69221,0.49,0.52497,0.51883
+"Defect-aware crops (+10 epochs), seed 42",19 classes,hflip,Bearing,0.78433,0.90539,0.85435,0.35,0.80026,0.79385
+"Defect-aware crops (+10 epochs), seed 42",19 classes,hflip,EJoint,0.72654,0.81264,0.87272,0.79,0.73184,0.71732
+"Defect-aware crops (+10 epochs), seed 42",19 classes,hflip,Drainage,0.70014,0.7935,0.85613,0.37,0.71751,0.70417
+"Defect-aware crops (+10 epochs), seed 42",19 classes,hflip,PEquipment,0.79114,0.88679,0.88002,0.9,0.79535,0.79058
+"Defect-aware crops (+10 epochs), seed 42",19 classes,hflip,JTape,0.50887,0.77862,0.59494,0.51,0.50938,0.5049
+"Defect-aware crops (+10 epochs), seed 42",19 classes,hflip,WConccor,0.06639,0.334,0.07653,0.01,0.11985,0.10874
+"Defect-aware crops (+10 epochs), seed 42",7 defect classes,none,Crack,0.33934,0.52563,0.48914,0.43,0.33952,0.33534
+"Defect-aware crops (+10 epochs), seed 42",7 defect classes,none,ACrack,0.54452,0.67847,0.73391,0.84,0.55212,0.5376
+"Defect-aware crops (+10 epochs), seed 42",7 defect classes,none,Efflorescence,0.41002,0.71241,0.49134,0.11,0.4186,0.41633
+"Defect-aware crops (+10 epochs), seed 42",7 defect classes,none,Rust,0.48681,0.74855,0.58198,0.11,0.49813,0.48956
+"Defect-aware crops (+10 epochs), seed 42",7 defect classes,none,Cavity,0.19688,0.43027,0.26631,0.01,0.20574,0.1875
+"Defect-aware crops (+10 epochs), seed 42",7 defect classes,none,Spalling,0.47887,0.67966,0.61845,0.61,0.47926,0.4777
+"Defect-aware crops (+10 epochs), seed 42",7 defect classes,none,ExposedRebars,0.52051,0.67712,0.69235,0.51,0.52057,0.51628
+"Defect-aware crops (+10 epochs), seed 42",7 defect classes,hflip,Crack,0.34155,0.54908,0.47469,0.46,0.34521,0.34235
+"Defect-aware crops (+10 epochs), seed 42",7 defect classes,hflip,ACrack,0.54068,0.68528,0.71929,0.83,0.54459,0.52869
+"Defect-aware crops (+10 epochs), seed 42",7 defect classes,hflip,Efflorescence,0.4078,0.73149,0.47959,0.18,0.43403,0.4326
+"Defect-aware crops (+10 epochs), seed 42",7 defect classes,hflip,Rust,0.50275,0.75531,0.60056,0.27,0.51231,0.50714
+"Defect-aware crops (+10 epochs), seed 42",7 defect classes,hflip,Cavity,0.20505,0.4558,0.27152,0.01,0.22587,0.19663
+"Defect-aware crops (+10 epochs), seed 42",7 defect classes,hflip,Spalling,0.48392,0.69315,0.61585,0.51,0.48419,0.48091
+"Defect-aware crops (+10 epochs), seed 42",7 defect classes,hflip,ExposedRebars,0.52274,0.68103,0.69221,0.49,0.52497,0.51883

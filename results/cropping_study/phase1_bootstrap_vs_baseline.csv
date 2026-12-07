@@ -1,0 +1,2 @@
+policy,d_miou19,ci19_lo,ci19_hi,d_miou7,ci7_lo,ci7_hi,d_crack_iou,crack_ci_lo,crack_ci_hi,d_small_regions_detected,small_ci_lo,small_ci_hi,d_thin_crack_recall
+defect-aware native-resolution crops,-0.00486,-0.01663,0.00705,-0.01048,-0.03013,0.00828,0.00144,-0.02247,0.02663,-0.01284,-0.03208,0.00531,0.0293

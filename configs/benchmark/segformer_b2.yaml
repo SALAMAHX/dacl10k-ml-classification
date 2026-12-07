@@ -1,0 +1,17 @@
+# segformer_b2 in the 19-class architecture benchmark: same data, loss, schedule and budget as dinov2_l_upernet.yaml; model-specific LR and batch.
+# NOTE: this run trained with zoom_flip_color + CutMix, not flip + CutMix (see README, "Known issue"); the setting below reproduces what ran.
+name: segformer_b2
+model: segformer_b2
+aug: zoom_flip_color
+cutmix: 0.5
+epochs: 80
+bs: 16
+accum: 2                  # effective batch 32
+lr: 6.0e-5                 # encoder; decoder 10x
+dec_lr_factor: 10
+wd: 0.01
+warmup: 1500
+warmup_start: 0.1
+seed: 42
+save_best: 1
+eval_bs: 16

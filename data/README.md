@@ -1,40 +1,35 @@
-# data/ — how to get the DACL10K dataset
+# Data
 
-The dataset is **not** stored on GitHub (about 5 GB, license CC BY-NC 4.0).
-Git ignores everything in this folder except this file.
+The dataset is not included in this repository. Everything in `data/` except this file is ignored by git.
 
-## Steps (run from the project folder)
+## dacl10k v2
 
-1. Download (about 5 GB):
-   ```bash
-   curl -L -C - -o data/dacl10k_v2_devphase.zip \
-     https://dacl10k.s3.eu-central-1.amazonaws.com/dacl10k-challenge/dacl10k_v2_devphase.zip
-   ```
-2. Check the download. The output must be
-   `dcbcd5fb82699076a2c7f3a72492a9ef798870e0ca1f0c9399360f273ea95260`:
-   ```bash
-   shasum -a 256 data/dacl10k_v2_devphase.zip
-   ```
-3. Unzip:
-   ```bash
-   mkdir -p data/dacl10k && unzip -q data/dacl10k_v2_devphase.zip -d data/dacl10k
-   ```
+The dataset is dacl10k (Flotzinger et al., WACV 2024): 9,920 bridge-inspection images with polygon labels for 19 classes (13 damage types and 6 bridge components).
 
-## Result
+| Split | Images | Labels | Used here as |
+|---|---|---|---|
+| train | 6,935 | public | training |
+| validation | 975 | public | **all reported results** |
+| test | 2,010 | not public | not used |
 
-```
-data/dacl10k/dacl10k_v2_devphase/
-├── annotations/
-│   ├── train/        6,935 .json files
-│   └── validation/     975 .json files
-└── images/
-    ├── train/        6,935 .jpg files
-    ├── validation/     975 .jpg files
-    └── testdev/      1,012 .jpg files (no labels, not used)
+Download it in either of two ways:
+
+```bash
+python scripts/prepare_data.py --download      # Hugging Face mirror Voxel51/dacl10k (FiftyOne format) -> data/raw/, then builds the cache
 ```
 
-The notebook also creates `data/cache/images_224.npy` (all photos resized to 224×224, about 1.2 GB)
-so that later runs are faster. It is rebuilt automatically if deleted.
+Or get it from the official toolkit at https://github.com/phiyodr/dacl10k-toolkit. The scripts expect the FiftyOne layout: `samples.json` and `data/*.jpg`.
 
-Source: <https://github.com/phiyodr/dacl10k-toolkit>. Citation: J. Flotzinger, P. J. Rösch and
-T. Braml, "dacl10k: Benchmark for Semantic Bridge Damage Segmentation," WACV 2024.
+**Licence:** the dacl10k authors release the data under **CC BY-NC 4.0** (non-commercial use, attribution required). The Hugging Face mirror's card states CC BY 4.0. Follow the stricter, original licence and cite:
+
+> J. Flotzinger, P. J. Rösch, T. Braml. *dacl10k: Benchmark for Semantic Bridge Damage Segmentation.* WACV 2024. arXiv:2309.00460.
+
+## Layout after preparation
+
+```
+data/raw/            samples.json, data/*.jpg            ($DACL_RAW)
+data/sq640_19/       train_img.npy, train_t32.npy, train_names.csv,
+                     validation_img.npy, validation_t32.npy, validation_names.csv, meta.json   ($DACL_CACHE, about 23 GB)
+```
+
+Set `DACL_RAW`, `DACL_CACHE` and `DACL_RUNS` to keep the data, the cache or the training runs somewhere else, for example on a larger disk.

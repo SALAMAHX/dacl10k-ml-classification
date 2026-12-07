@@ -1,0 +1,70 @@
+{
+ "n_images": 975,
+ "models": {
+  "DINOv2-L/14 + UPerNet (best epoch 71)": {
+   "run": "dinov2_l_upernet_repro_s42__20261127_190936",
+   "checkpoint": "best_ep071_miou0.4901.pt",
+   "epoch": 71,
+   "log_check_19 classes": {
+    "computed": 0.49007533509157264,
+    "training_log": 0.4900758127937343
+   },
+   "log_check_7 defect classes": {
+    "computed": 0.4455636628195459,
+    "training_log": 0.44556360290448105
+   }
+  },
+  "DINOv2-L/14 + UPerNet (epoch 80)": {
+   "run": "dinov2_l_upernet_repro_s42__20261127_190936",
+   "checkpoint": "latest.pt",
+   "epoch": 80,
+   "log_check_19 classes": {
+    "computed": 0.48817723532968305,
+    "training_log": 0.48817840290933273
+   },
+   "log_check_7 defect classes": {
+    "computed": 0.44350338079854196,
+    "training_log": 0.44350948977339294
+   }
+  },
+  "SegFormer-B2 (epoch 80)": {
+   "run": "segformer_b2_19class_s42__20261202_153737",
+   "checkpoint": "latest.pt",
+   "epoch": 80,
+   "log_check_19 classes": {
+    "computed": 0.42112430544847107,
+    "training_log": 0.42111497041403906
+   },
+   "log_check_7 defect classes": {
+    "computed": 0.3880382902630389,
+    "training_log": 0.3879829645799897
+   }
+  },
+  "U-Net R50 (epoch 80)": {
+   "run": "unet_r50_19class_s42__20261203_003528",
+   "checkpoint": "latest.pt",
+   "epoch": 80,
+   "log_check_19 classes": {
+    "computed": 0.3567918954188703,
+    "training_log": 0.3567990239036347
+   },
+   "log_check_7 defect classes": {
+    "computed": 0.3409458352029557,
+    "training_log": 0.3409615742058642
+   }
+  },
+  "DeepLabV3+ R50 (epoch 80)": {
+   "run": "deeplabv3plus_r50_19class_s42__20261202_210744",
+   "checkpoint": "latest.pt",
+   "epoch": 80,
+   "log_check_19 classes": {
+    "computed": 0.37362503993952334,
+    "training_log": 0.3736227518235886
+   },
+   "log_check_7 defect classes": {
+    "computed": 0.3539708148746735,
+    "training_log": 0.3539622473801827
+   }
+  }
+ }
+}

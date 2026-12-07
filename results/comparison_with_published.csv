@@ -1,0 +1,9 @@
+model,selection,single_pass_0.5,flip_tta_0.5,flip_tta_per_class_tau_val_tuned,flip_tta_per_class_tau_crossfit,source
+dacl10k baseline (published),best epoch (val),34.6,,,,"Khan & Kromanis 2026, Tab. 1-2"
+SegFormer-B2 (published),best epoch (val),42.17,,,,"Khan & Kromanis 2026, Tab. 1-2"
+DINOv2-L + UPerNet (published),best epoch (val),49.16,49.51,49.68,,"Khan & Kromanis 2026, Tab. 1-2"
+"DINOv2-L/14 + UPerNet, our reproduction",best epoch (val),49.01,49.07,50.33,49.76,results/tta_thresholds/summary.csv
+"DINOv2-L/14 + UPerNet, ours (epoch 80)",final epoch,48.82,48.91,50.23,49.62,results/tta_thresholds/summary.csv
+"SegFormer-B2, ours (epoch 80)",final epoch,42.11,42.14,43.06,42.38,results/tta_thresholds/summary.csv
+"Matched baseline, ours (seed 42)",final epoch,48.51,48.78,49.53,48.86,results/cropping_study/tta_thresholds/summary.csv
+"Defect-aware crops, ours (seed 42)",final epoch,48.03,48.25,49.41,48.51,results/cropping_study/tta_thresholds/summary.csv

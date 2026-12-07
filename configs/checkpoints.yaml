@@ -1,0 +1,13 @@
+# Checkpoints evaluated in the paper. Paths are relative to $DACL_RUNS (default ./runs); scripts/train.py writes <name>_s<seed>/ckpt/.
+# best.pt = highest validation mIoU 19 during training (selected on the validation split); latest.pt = the last epoch.
+dinov2_best:     {label: "DINOv2-L/14 + UPerNet (best epoch)", model: dinov2_l_upernet, path: dinov2_l_upernet_s42/ckpt/best.pt}
+dinov2_ep80:     {label: "DINOv2-L/14 + UPerNet (epoch 80)", model: dinov2_l_upernet, path: dinov2_l_upernet_s42/ckpt/latest.pt}
+segformer_best:  {label: "SegFormer-B2 (best epoch)", model: segformer_b2, path: segformer_b2_s42/ckpt/best.pt}
+segformer_ep80:  {label: "SegFormer-B2 (epoch 80)", model: segformer_b2, path: segformer_b2_s42/ckpt/latest.pt}
+unet_best:       {label: "U-Net R50 (best epoch)", model: unet, path: unet_r50_s42/ckpt/best.pt}
+unet_ep80:       {label: "U-Net R50 (epoch 80)", model: unet, path: unet_r50_s42/ckpt/latest.pt}
+deeplab_best:    {label: "DeepLabV3+ R50 (best epoch)", model: deeplabv3plus, path: deeplabv3plus_r50_s42/ckpt/best.pt}
+deeplab_ep80:    {label: "DeepLabV3+ R50 (epoch 80)", model: deeplabv3plus, path: deeplabv3plus_r50_s42/ckpt/latest.pt}
+crop_baseline:   {label: "Matched baseline (+10 epochs)", model: dinov2_l_upernet, path: cropping_baseline_s42/ckpt/latest.pt}
+crop_defect:     {label: "Defect-aware crops (+10 epochs)", model: dinov2_l_upernet, path: cropping_defect_crops_s42/ckpt/latest.pt}
+crop_random:     {label: "Random crops, control (+10 epochs; not run)", model: dinov2_l_upernet, path: cropping_random_crops_s42/ckpt/latest.pt}

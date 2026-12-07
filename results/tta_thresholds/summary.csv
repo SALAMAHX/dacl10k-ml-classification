@@ -1,0 +1,21 @@
+model,classes,tta,miou_at_0.5,miou_oracle_per_class_tau,miou_crossfit_per_class_tau,miou_crossfit_per_class_tau_sd,miou_crossfit_global_tau,oracle_global_tau
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,none,0.49008,0.49592,0.49251,0.00101,0.49415,0.09
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,hflip,0.49073,0.5033,0.49759,0.00218,0.50059,0.17
+DINOv2-L/14 + UPerNet (best epoch 71),7 defect classes,none,0.44556,0.45192,0.44689,0.00247,0.44971,0.13
+DINOv2-L/14 + UPerNet (best epoch 71),7 defect classes,hflip,0.44792,0.45644,0.44948,0.003,0.4528,0.21
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,none,0.48818,0.49526,0.49196,0.00108,0.49313,0.07
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,hflip,0.48909,0.50227,0.49622,0.00192,0.49936,0.13
+DINOv2-L/14 + UPerNet (epoch 80),7 defect classes,none,0.4435,0.45121,0.44633,0.00221,0.44851,0.09
+DINOv2-L/14 + UPerNet (epoch 80),7 defect classes,hflip,0.44548,0.45635,0.44914,0.00269,0.45202,0.16
+SegFormer-B2 (epoch 80),19 classes,none,0.42112,0.4279,0.42278,0.00143,0.42395,0.21
+SegFormer-B2 (epoch 80),19 classes,hflip,0.42145,0.43063,0.42381,0.00181,0.42649,0.24
+SegFormer-B2 (epoch 80),7 defect classes,none,0.38804,0.39508,0.38827,0.00383,0.39065,0.22
+SegFormer-B2 (epoch 80),7 defect classes,hflip,0.38716,0.39692,0.38877,0.00447,0.39168,0.24
+U-Net R50 (epoch 80),19 classes,none,0.35679,0.36212,0.36016,0.00105,0.35932,0.2
+U-Net R50 (epoch 80),19 classes,hflip,0.35867,0.3706,0.36714,0.00146,0.36758,0.29
+U-Net R50 (epoch 80),7 defect classes,none,0.34095,0.34418,0.34163,0.00181,0.34221,0.2
+U-Net R50 (epoch 80),7 defect classes,hflip,0.3429,0.35019,0.34615,0.00291,0.34712,0.37
+DeepLabV3+ R50 (epoch 80),19 classes,none,0.37363,0.38242,0.37703,0.00146,0.37664,0.2
+DeepLabV3+ R50 (epoch 80),19 classes,hflip,0.37597,0.38863,0.38205,0.00188,0.38188,0.26
+DeepLabV3+ R50 (epoch 80),7 defect classes,none,0.35397,0.35897,0.35196,0.00296,0.35427,0.33
+DeepLabV3+ R50 (epoch 80),7 defect classes,hflip,0.35526,0.36348,0.35522,0.00351,0.35657,0.46

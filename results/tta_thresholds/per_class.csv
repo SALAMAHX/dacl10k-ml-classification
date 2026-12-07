@@ -1,0 +1,261 @@
+model,classes,tta,class,iou_at_0.5,precision_at_0.5,recall_at_0.5,oracle_tau,iou_oracle_tau,iou_crossfit_tau
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,none,Crack,0.33162,0.57426,0.43972,0.05,0.33685,0.33425
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,none,ACrack,0.57075,0.76802,0.68964,0.1,0.57702,0.57262
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,none,Wetspot,0.27072,0.62192,0.32406,0.01,0.28554,0.28487
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,none,Efflorescence,0.43538,0.74528,0.51149,0.03,0.44976,0.44777
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,none,Rust,0.50866,0.76021,0.60587,0.14,0.51288,0.51129
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,none,Rockpocket,0.16528,0.43404,0.21069,0.01,0.17515,0.17313
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,none,Hollowareas,0.66263,0.82319,0.77259,0.34,0.66295,0.6606
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,none,Cavity,0.24067,0.62381,0.28153,0.01,0.25225,0.23435
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,none,Spalling,0.47316,0.69374,0.59809,0.24,0.47503,0.47422
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,none,Graffiti,0.65767,0.89682,0.71151,0.14,0.66035,0.65676
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,none,Weathering,0.4336,0.67508,0.54795,0.05,0.44719,0.44472
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,none,Restformwork,0.42069,0.74727,0.49048,0.07,0.42264,0.42082
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,none,ExposedRebars,0.55872,0.72489,0.70907,0.3,0.55967,0.55373
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,none,Bearing,0.78115,0.91045,0.84616,0.04,0.78529,0.78389
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,none,EJoint,0.75629,0.86831,0.85428,0.38,0.75666,0.75266
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,none,Drainage,0.71625,0.82829,0.84114,0.16,0.71704,0.70994
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,none,PEquipment,0.79824,0.89181,0.88383,0.16,0.79995,0.79807
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,none,JTape,0.49367,0.77469,0.57643,0.01,0.50651,0.50423
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,none,WConccor,0.03628,0.22905,0.04133,0.01,0.03984,0.0397
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,hflip,Crack,0.34123,0.60081,0.44128,0.21,0.35628,0.35301
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,hflip,ACrack,0.5718,0.78655,0.67682,0.24,0.57392,0.56659
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,hflip,Wetspot,0.25087,0.61321,0.29804,0.01,0.31068,0.30959
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,hflip,Efflorescence,0.43022,0.76543,0.49555,0.07,0.44986,0.44818
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,hflip,Rust,0.51489,0.76776,0.60988,0.24,0.51884,0.51626
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,hflip,Rockpocket,0.16079,0.53641,0.18674,0.01,0.17645,0.16707
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,hflip,Hollowareas,0.67006,0.84176,0.76663,0.51,0.67067,0.66567
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,hflip,Cavity,0.23614,0.60445,0.2793,0.01,0.24918,0.22947
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,hflip,Spalling,0.47953,0.70749,0.59811,0.35,0.48137,0.4786
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,hflip,Graffiti,0.65835,0.90633,0.70641,0.26,0.66378,0.66051
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,hflip,Weathering,0.43271,0.67878,0.54413,0.05,0.45076,0.44836
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,hflip,Restformwork,0.42338,0.7615,0.4881,0.11,0.43278,0.42697
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,hflip,ExposedRebars,0.56165,0.74292,0.69715,0.49,0.56563,0.55429
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,hflip,Bearing,0.77933,0.91604,0.83928,0.03,0.7945,0.79026
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,hflip,EJoint,0.75298,0.86441,0.85382,0.54,0.75393,0.74685
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,hflip,Drainage,0.73669,0.83283,0.86452,0.37,0.74961,0.73816
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,hflip,PEquipment,0.78941,0.89444,0.87051,0.25,0.80274,0.79971
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,hflip,JTape,0.50375,0.78932,0.582,0.1,0.51478,0.50835
+DINOv2-L/14 + UPerNet (best epoch 71),19 classes,hflip,WConccor,0.03003,0.23317,0.03332,0.01,0.04692,0.04639
+DINOv2-L/14 + UPerNet (best epoch 71),7 defect classes,none,Crack,0.33162,0.57426,0.43972,0.05,0.33685,0.33425
+DINOv2-L/14 + UPerNet (best epoch 71),7 defect classes,none,ACrack,0.57075,0.76802,0.68964,0.1,0.57702,0.57262
+DINOv2-L/14 + UPerNet (best epoch 71),7 defect classes,none,Efflorescence,0.43538,0.74528,0.51149,0.03,0.44976,0.44777
+DINOv2-L/14 + UPerNet (best epoch 71),7 defect classes,none,Rust,0.50866,0.76021,0.60587,0.14,0.51288,0.51129
+DINOv2-L/14 + UPerNet (best epoch 71),7 defect classes,none,Cavity,0.24067,0.62381,0.28153,0.01,0.25225,0.23435
+DINOv2-L/14 + UPerNet (best epoch 71),7 defect classes,none,Spalling,0.47316,0.69374,0.59809,0.24,0.47503,0.47422
+DINOv2-L/14 + UPerNet (best epoch 71),7 defect classes,none,ExposedRebars,0.55872,0.72489,0.70907,0.3,0.55967,0.55373
+DINOv2-L/14 + UPerNet (best epoch 71),7 defect classes,hflip,Crack,0.34123,0.60081,0.44128,0.21,0.35628,0.35301
+DINOv2-L/14 + UPerNet (best epoch 71),7 defect classes,hflip,ACrack,0.5718,0.78655,0.67682,0.24,0.57392,0.56659
+DINOv2-L/14 + UPerNet (best epoch 71),7 defect classes,hflip,Efflorescence,0.43022,0.76543,0.49555,0.07,0.44986,0.44818
+DINOv2-L/14 + UPerNet (best epoch 71),7 defect classes,hflip,Rust,0.51489,0.76776,0.60988,0.24,0.51884,0.51626
+DINOv2-L/14 + UPerNet (best epoch 71),7 defect classes,hflip,Cavity,0.23614,0.60445,0.2793,0.01,0.24918,0.22947
+DINOv2-L/14 + UPerNet (best epoch 71),7 defect classes,hflip,Spalling,0.47953,0.70749,0.59811,0.35,0.48137,0.4786
+DINOv2-L/14 + UPerNet (best epoch 71),7 defect classes,hflip,ExposedRebars,0.56165,0.74292,0.69715,0.49,0.56563,0.55429
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,none,Crack,0.32236,0.59423,0.41335,0.02,0.33037,0.32812
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,none,ACrack,0.56791,0.78296,0.67402,0.05,0.58077,0.57661
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,none,Wetspot,0.27241,0.61203,0.32927,0.01,0.28973,0.28939
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,none,Efflorescence,0.43357,0.74041,0.51129,0.03,0.44777,0.4456
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,none,Rust,0.50764,0.77061,0.598,0.12,0.51349,0.51195
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,none,Rockpocket,0.16365,0.42482,0.21024,0.01,0.17399,0.1721
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,none,Hollowareas,0.66716,0.82468,0.77743,0.27,0.66798,0.66645
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,none,Cavity,0.24076,0.62364,0.28169,0.01,0.25096,0.23359
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,none,Spalling,0.47297,0.69177,0.59925,0.26,0.4753,0.47469
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,none,Graffiti,0.65269,0.88946,0.71031,0.18,0.65527,0.65169
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,none,Weathering,0.43086,0.68556,0.53698,0.03,0.44898,0.44685
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,none,Restformwork,0.42045,0.73549,0.49536,0.01,0.42567,0.42486
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,none,ExposedRebars,0.55932,0.72559,0.70937,0.33,0.55981,0.55375
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,none,Bearing,0.78103,0.91315,0.8437,0.04,0.78547,0.78355
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,none,EJoint,0.74674,0.86269,0.84747,0.13,0.74818,0.7425
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,none,Drainage,0.71293,0.82679,0.8381,0.52,0.71294,0.70572
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,none,PEquipment,0.79905,0.8886,0.88799,0.26,0.79981,0.79872
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,none,JTape,0.48934,0.77557,0.57006,0.01,0.50357,0.50124
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,none,WConccor,0.03453,0.25924,0.03831,0.01,0.03993,0.03986
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,hflip,Crack,0.3321,0.6227,0.41575,0.11,0.35215,0.34904
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,hflip,ACrack,0.56579,0.80259,0.65726,0.1,0.57658,0.56869
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,hflip,Wetspot,0.2564,0.61527,0.30536,0.01,0.31189,0.31058
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,hflip,Efflorescence,0.42701,0.7551,0.49565,0.05,0.44633,0.44376
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,hflip,Rust,0.51168,0.77895,0.5986,0.2,0.51924,0.51655
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,hflip,Rockpocket,0.16452,0.52973,0.19266,0.01,0.17448,0.16536
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,hflip,Hollowareas,0.67224,0.84078,0.77031,0.51,0.67248,0.66553
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,hflip,Cavity,0.23448,0.60056,0.2778,0.01,0.24951,0.2295
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,hflip,Spalling,0.47956,0.70651,0.59887,0.43,0.48176,0.4793
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,hflip,Graffiti,0.65504,0.90124,0.70569,0.31,0.65904,0.65436
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,hflip,Weathering,0.43052,0.68955,0.53402,0.04,0.45265,0.45067
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,hflip,Restformwork,0.42421,0.74956,0.49427,0.07,0.43166,0.42645
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,hflip,ExposedRebars,0.56777,0.75635,0.69486,0.49,0.56886,0.55713
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,hflip,Bearing,0.77673,0.91796,0.83467,0.02,0.79055,0.78526
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,hflip,EJoint,0.74386,0.86143,0.84497,0.33,0.7443,0.73657
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,hflip,Drainage,0.7313,0.83503,0.8548,0.49,0.74621,0.73546
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,hflip,PEquipment,0.79288,0.89109,0.87797,0.31,0.80136,0.79665
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,hflip,JTape,0.49722,0.79375,0.571,0.07,0.51699,0.5107
+DINOv2-L/14 + UPerNet (epoch 80),19 classes,hflip,WConccor,0.02936,0.23932,0.03238,0.01,0.04711,0.04664
+DINOv2-L/14 + UPerNet (epoch 80),7 defect classes,none,Crack,0.32236,0.59423,0.41335,0.02,0.33037,0.32812
+DINOv2-L/14 + UPerNet (epoch 80),7 defect classes,none,ACrack,0.56791,0.78296,0.67402,0.05,0.58077,0.57661
+DINOv2-L/14 + UPerNet (epoch 80),7 defect classes,none,Efflorescence,0.43357,0.74041,0.51129,0.03,0.44777,0.4456
+DINOv2-L/14 + UPerNet (epoch 80),7 defect classes,none,Rust,0.50764,0.77061,0.598,0.12,0.51349,0.51195
+DINOv2-L/14 + UPerNet (epoch 80),7 defect classes,none,Cavity,0.24076,0.62364,0.28169,0.01,0.25096,0.23359
+DINOv2-L/14 + UPerNet (epoch 80),7 defect classes,none,Spalling,0.47297,0.69177,0.59925,0.26,0.4753,0.47469
+DINOv2-L/14 + UPerNet (epoch 80),7 defect classes,none,ExposedRebars,0.55932,0.72559,0.70937,0.33,0.55981,0.55375
+DINOv2-L/14 + UPerNet (epoch 80),7 defect classes,hflip,Crack,0.3321,0.6227,0.41575,0.11,0.35215,0.34904
+DINOv2-L/14 + UPerNet (epoch 80),7 defect classes,hflip,ACrack,0.56579,0.80259,0.65726,0.1,0.57658,0.56869
+DINOv2-L/14 + UPerNet (epoch 80),7 defect classes,hflip,Efflorescence,0.42701,0.7551,0.49565,0.05,0.44633,0.44376
+DINOv2-L/14 + UPerNet (epoch 80),7 defect classes,hflip,Rust,0.51168,0.77895,0.5986,0.2,0.51924,0.51655
+DINOv2-L/14 + UPerNet (epoch 80),7 defect classes,hflip,Cavity,0.23448,0.60056,0.2778,0.01,0.24951,0.2295
+DINOv2-L/14 + UPerNet (epoch 80),7 defect classes,hflip,Spalling,0.47956,0.70651,0.59887,0.43,0.48176,0.4793
+DINOv2-L/14 + UPerNet (epoch 80),7 defect classes,hflip,ExposedRebars,0.56777,0.75635,0.69486,0.49,0.56886,0.55713
+SegFormer-B2 (epoch 80),19 classes,none,Crack,0.29688,0.49978,0.42239,0.32,0.2977,0.29583
+SegFormer-B2 (epoch 80),19 classes,none,ACrack,0.5419,0.74604,0.66448,0.01,0.54577,0.53025
+SegFormer-B2 (epoch 80),19 classes,none,Wetspot,0.24398,0.44946,0.34797,0.53,0.24398,0.23906
+SegFormer-B2 (epoch 80),19 classes,none,Efflorescence,0.38359,0.68227,0.46702,0.14,0.39213,0.38923
+SegFormer-B2 (epoch 80),19 classes,none,Rust,0.44631,0.69741,0.55348,0.17,0.45762,0.45167
+SegFormer-B2 (epoch 80),19 classes,none,Rockpocket,0.12019,0.30689,0.16498,0.01,0.13237,0.12565
+SegFormer-B2 (epoch 80),19 classes,none,Hollowareas,0.53683,0.75233,0.65207,0.18,0.54426,0.54094
+SegFormer-B2 (epoch 80),19 classes,none,Cavity,0.18322,0.39908,0.25302,0.02,0.20509,0.19026
+SegFormer-B2 (epoch 80),19 classes,none,Spalling,0.43408,0.64627,0.56934,0.51,0.43409,0.4327
+SegFormer-B2 (epoch 80),19 classes,none,Graffiti,0.62448,0.8827,0.68099,0.13,0.62998,0.62357
+SegFormer-B2 (epoch 80),19 classes,none,Weathering,0.40176,0.61515,0.53666,0.33,0.40562,0.4041
+SegFormer-B2 (epoch 80),19 classes,none,Restformwork,0.37364,0.71687,0.43833,0.01,0.38683,0.38415
+SegFormer-B2 (epoch 80),19 classes,none,ExposedRebars,0.43029,0.66536,0.54913,0.08,0.43319,0.42794
+SegFormer-B2 (epoch 80),19 classes,none,Bearing,0.64647,0.85603,0.72533,0.04,0.65454,0.65109
+SegFormer-B2 (epoch 80),19 classes,none,EJoint,0.57454,0.77568,0.68903,0.15,0.57637,0.56563
+SegFormer-B2 (epoch 80),19 classes,none,Drainage,0.59217,0.78676,0.70539,0.09,0.59838,0.5941
+SegFormer-B2 (epoch 80),19 classes,none,PEquipment,0.721,0.83729,0.83849,0.63,0.72137,0.71846
+SegFormer-B2 (epoch 80),19 classes,none,JTape,0.39484,0.70339,0.47371,0.05,0.40112,0.39847
+SegFormer-B2 (epoch 80),19 classes,none,WConccor,0.05517,0.43106,0.05951,0.01,0.06973,0.06973
+SegFormer-B2 (epoch 80),19 classes,hflip,Crack,0.30353,0.51366,0.42594,0.41,0.30415,0.30187
+SegFormer-B2 (epoch 80),19 classes,hflip,ACrack,0.53977,0.74285,0.66381,0.02,0.55065,0.5332
+SegFormer-B2 (epoch 80),19 classes,hflip,Wetspot,0.24518,0.46202,0.34315,0.43,0.24608,0.24061
+SegFormer-B2 (epoch 80),19 classes,hflip,Efflorescence,0.38266,0.69063,0.46182,0.15,0.39124,0.38749
+SegFormer-B2 (epoch 80),19 classes,hflip,Rust,0.448,0.69938,0.55484,0.16,0.45993,0.45401
+SegFormer-B2 (epoch 80),19 classes,hflip,Rockpocket,0.11735,0.32034,0.15625,0.01,0.13764,0.13034
+SegFormer-B2 (epoch 80),19 classes,hflip,Hollowareas,0.54035,0.75298,0.65677,0.27,0.54784,0.54489
+SegFormer-B2 (epoch 80),19 classes,hflip,Cavity,0.17484,0.38392,0.24302,0.01,0.20181,0.18575
+SegFormer-B2 (epoch 80),19 classes,hflip,Spalling,0.43708,0.65218,0.56994,0.51,0.4371,0.43593
+SegFormer-B2 (epoch 80),19 classes,hflip,Graffiti,0.62275,0.88393,0.67821,0.12,0.62874,0.62049
+SegFormer-B2 (epoch 80),19 classes,hflip,Weathering,0.39876,0.6144,0.53187,0.3,0.4054,0.40396
+SegFormer-B2 (epoch 80),19 classes,hflip,Restformwork,0.37917,0.73421,0.4395,0.05,0.39103,0.38458
+SegFormer-B2 (epoch 80),19 classes,hflip,ExposedRebars,0.42423,0.66427,0.54001,0.19,0.43358,0.42315
+SegFormer-B2 (epoch 80),19 classes,hflip,Bearing,0.64861,0.85767,0.72685,0.07,0.6607,0.65577
+SegFormer-B2 (epoch 80),19 classes,hflip,EJoint,0.5717,0.78611,0.67702,0.5,0.5717,0.55588
+SegFormer-B2 (epoch 80),19 classes,hflip,Drainage,0.59346,0.78983,0.70475,0.19,0.60408,0.60104
+SegFormer-B2 (epoch 80),19 classes,hflip,PEquipment,0.72106,0.83736,0.8385,0.5,0.72106,0.71806
+SegFormer-B2 (epoch 80),19 classes,hflip,JTape,0.39997,0.72276,0.47246,0.03,0.41176,0.39997
+SegFormer-B2 (epoch 80),19 classes,hflip,WConccor,0.05911,0.48034,0.06315,0.01,0.07747,0.07545
+SegFormer-B2 (epoch 80),7 defect classes,none,Crack,0.29688,0.49978,0.42239,0.32,0.2977,0.29583
+SegFormer-B2 (epoch 80),7 defect classes,none,ACrack,0.5419,0.74604,0.66448,0.01,0.54577,0.53025
+SegFormer-B2 (epoch 80),7 defect classes,none,Efflorescence,0.38359,0.68227,0.46702,0.14,0.39213,0.38923
+SegFormer-B2 (epoch 80),7 defect classes,none,Rust,0.44631,0.69741,0.55348,0.17,0.45762,0.45167
+SegFormer-B2 (epoch 80),7 defect classes,none,Cavity,0.18322,0.39908,0.25302,0.02,0.20509,0.19026
+SegFormer-B2 (epoch 80),7 defect classes,none,Spalling,0.43408,0.64627,0.56934,0.51,0.43409,0.4327
+SegFormer-B2 (epoch 80),7 defect classes,none,ExposedRebars,0.43029,0.66536,0.54913,0.08,0.43319,0.42794
+SegFormer-B2 (epoch 80),7 defect classes,hflip,Crack,0.30353,0.51366,0.42594,0.41,0.30415,0.30187
+SegFormer-B2 (epoch 80),7 defect classes,hflip,ACrack,0.53977,0.74285,0.66381,0.02,0.55065,0.5332
+SegFormer-B2 (epoch 80),7 defect classes,hflip,Efflorescence,0.38266,0.69063,0.46182,0.15,0.39124,0.38749
+SegFormer-B2 (epoch 80),7 defect classes,hflip,Rust,0.448,0.69938,0.55484,0.16,0.45993,0.45401
+SegFormer-B2 (epoch 80),7 defect classes,hflip,Cavity,0.17484,0.38392,0.24302,0.01,0.20181,0.18575
+SegFormer-B2 (epoch 80),7 defect classes,hflip,Spalling,0.43708,0.65218,0.56994,0.51,0.4371,0.43593
+SegFormer-B2 (epoch 80),7 defect classes,hflip,ExposedRebars,0.42423,0.66427,0.54001,0.19,0.43358,0.42315
+U-Net R50 (epoch 80),19 classes,none,Crack,0.27964,0.51507,0.37957,0.26,0.28021,0.27861
+U-Net R50 (epoch 80),19 classes,none,ACrack,0.43364,0.65897,0.55912,0.66,0.43422,0.4298
+U-Net R50 (epoch 80),19 classes,none,Wetspot,0.20275,0.38096,0.30237,0.09,0.21115,0.20819
+U-Net R50 (epoch 80),19 classes,none,Efflorescence,0.32968,0.66341,0.3959,0.06,0.33817,0.33742
+U-Net R50 (epoch 80),19 classes,none,Rust,0.3955,0.68637,0.48274,0.13,0.40002,0.39855
+U-Net R50 (epoch 80),19 classes,none,Rockpocket,0.12289,0.24225,0.19963,0.24,0.12333,0.12094
+U-Net R50 (epoch 80),19 classes,none,Hollowareas,0.46692,0.73534,0.56124,0.09,0.47425,0.47273
+U-Net R50 (epoch 80),19 classes,none,Cavity,0.15405,0.29107,0.24657,0.06,0.15546,0.14953
+U-Net R50 (epoch 80),19 classes,none,Spalling,0.39501,0.65476,0.49892,0.22,0.39817,0.39651
+U-Net R50 (epoch 80),19 classes,none,Graffiti,0.55737,0.85183,0.61721,0.04,0.5665,0.56301
+U-Net R50 (epoch 80),19 classes,none,Weathering,0.36191,0.54409,0.51943,0.33,0.36843,0.36748
+U-Net R50 (epoch 80),19 classes,none,Restformwork,0.31811,0.68539,0.3725,0.01,0.32615,0.32611
+U-Net R50 (epoch 80),19 classes,none,ExposedRebars,0.3991,0.67156,0.49589,0.02,0.40304,0.40102
+U-Net R50 (epoch 80),19 classes,none,Bearing,0.51964,0.8306,0.58124,0.01,0.5315,0.53097
+U-Net R50 (epoch 80),19 classes,none,EJoint,0.39338,0.6559,0.49567,0.14,0.39568,0.39419
+U-Net R50 (epoch 80),19 classes,none,Drainage,0.42538,0.74002,0.50011,0.01,0.4361,0.4361
+U-Net R50 (epoch 80),19 classes,none,PEquipment,0.65154,0.81571,0.764,0.27,0.65233,0.65005
+U-Net R50 (epoch 80),19 classes,none,JTape,0.30604,0.63579,0.3711,0.01,0.31189,0.31106
+U-Net R50 (epoch 80),19 classes,none,WConccor,0.06649,0.13428,0.11638,0.02,0.07368,0.07075
+U-Net R50 (epoch 80),19 classes,hflip,Crack,0.28278,0.54377,0.37074,0.35,0.28938,0.28775
+U-Net R50 (epoch 80),19 classes,hflip,ACrack,0.43773,0.6901,0.54482,0.51,0.43803,0.43003
+U-Net R50 (epoch 80),19 classes,hflip,Wetspot,0.20446,0.39544,0.29744,0.16,0.21704,0.21326
+U-Net R50 (epoch 80),19 classes,hflip,Efflorescence,0.33266,0.68276,0.39347,0.1,0.34315,0.3418
+U-Net R50 (epoch 80),19 classes,hflip,Rust,0.39609,0.69915,0.47746,0.23,0.40303,0.40064
+U-Net R50 (epoch 80),19 classes,hflip,Rockpocket,0.12438,0.26881,0.18798,0.45,0.13245,0.12912
+U-Net R50 (epoch 80),19 classes,hflip,Hollowareas,0.47194,0.75995,0.55461,0.15,0.48413,0.4824
+U-Net R50 (epoch 80),19 classes,hflip,Cavity,0.15069,0.29562,0.2351,0.09,0.16334,0.15635
+U-Net R50 (epoch 80),19 classes,hflip,Spalling,0.40025,0.67047,0.49827,0.49,0.40065,0.39777
+U-Net R50 (epoch 80),19 classes,hflip,Graffiti,0.56395,0.86548,0.61813,0.07,0.5714,0.56688
+U-Net R50 (epoch 80),19 classes,hflip,Weathering,0.36679,0.55698,0.51788,0.33,0.37729,0.3765
+U-Net R50 (epoch 80),19 classes,hflip,Restformwork,0.30603,0.71589,0.34833,0.01,0.34351,0.34216
+U-Net R50 (epoch 80),19 classes,hflip,ExposedRebars,0.40008,0.69595,0.48483,0.13,0.41378,0.40873
+U-Net R50 (epoch 80),19 classes,hflip,Bearing,0.50809,0.86028,0.55379,0.01,0.5467,0.54066
+U-Net R50 (epoch 80),19 classes,hflip,EJoint,0.40798,0.69489,0.49701,0.5,0.40798,0.40481
+U-Net R50 (epoch 80),19 classes,hflip,Drainage,0.42176,0.76919,0.48288,0.01,0.4587,0.45831
+U-Net R50 (epoch 80),19 classes,hflip,PEquipment,0.65421,0.82469,0.75989,0.49,0.65628,0.65416
+U-Net R50 (epoch 80),19 classes,hflip,JTape,0.30705,0.68921,0.3564,0.01,0.31563,0.30986
+U-Net R50 (epoch 80),19 classes,hflip,WConccor,0.07787,0.17512,0.12299,0.49,0.07894,0.07447
+U-Net R50 (epoch 80),7 defect classes,none,Crack,0.27964,0.51507,0.37957,0.26,0.28021,0.27861
+U-Net R50 (epoch 80),7 defect classes,none,ACrack,0.43364,0.65897,0.55912,0.66,0.43422,0.4298
+U-Net R50 (epoch 80),7 defect classes,none,Efflorescence,0.32968,0.66341,0.3959,0.06,0.33817,0.33742
+U-Net R50 (epoch 80),7 defect classes,none,Rust,0.3955,0.68637,0.48274,0.13,0.40002,0.39855
+U-Net R50 (epoch 80),7 defect classes,none,Cavity,0.15405,0.29107,0.24657,0.06,0.15546,0.14953
+U-Net R50 (epoch 80),7 defect classes,none,Spalling,0.39501,0.65476,0.49892,0.22,0.39817,0.39651
+U-Net R50 (epoch 80),7 defect classes,none,ExposedRebars,0.3991,0.67156,0.49589,0.02,0.40304,0.40102
+U-Net R50 (epoch 80),7 defect classes,hflip,Crack,0.28278,0.54377,0.37074,0.35,0.28938,0.28775
+U-Net R50 (epoch 80),7 defect classes,hflip,ACrack,0.43773,0.6901,0.54482,0.51,0.43803,0.43003
+U-Net R50 (epoch 80),7 defect classes,hflip,Efflorescence,0.33266,0.68276,0.39347,0.1,0.34315,0.3418
+U-Net R50 (epoch 80),7 defect classes,hflip,Rust,0.39609,0.69915,0.47746,0.23,0.40303,0.40064
+U-Net R50 (epoch 80),7 defect classes,hflip,Cavity,0.15069,0.29562,0.2351,0.09,0.16334,0.15635
+U-Net R50 (epoch 80),7 defect classes,hflip,Spalling,0.40025,0.67047,0.49827,0.49,0.40065,0.39777
+U-Net R50 (epoch 80),7 defect classes,hflip,ExposedRebars,0.40008,0.69595,0.48483,0.13,0.41378,0.40873
+DeepLabV3+ R50 (epoch 80),19 classes,none,Crack,0.27741,0.5046,0.38124,0.25,0.27932,0.27735
+DeepLabV3+ R50 (epoch 80),19 classes,none,ACrack,0.47579,0.61081,0.68278,0.92,0.48841,0.47746
+DeepLabV3+ R50 (epoch 80),19 classes,none,Wetspot,0.23266,0.42187,0.34157,0.1,0.24119,0.23784
+DeepLabV3+ R50 (epoch 80),19 classes,none,Efflorescence,0.3399,0.67777,0.40542,0.18,0.34814,0.34457
+DeepLabV3+ R50 (epoch 80),19 classes,none,Rust,0.39215,0.68998,0.47603,0.17,0.40059,0.39849
+DeepLabV3+ R50 (epoch 80),19 classes,none,Rockpocket,0.11004,0.35353,0.13776,0.01,0.11794,0.11484
+DeepLabV3+ R50 (epoch 80),19 classes,none,Hollowareas,0.52267,0.76576,0.62213,0.17,0.52974,0.52664
+DeepLabV3+ R50 (epoch 80),19 classes,none,Cavity,0.19913,0.34239,0.32246,0.43,0.19937,0.1761
+DeepLabV3+ R50 (epoch 80),19 classes,none,Spalling,0.40019,0.62428,0.52716,0.45,0.40032,0.39845
+DeepLabV3+ R50 (epoch 80),19 classes,none,Graffiti,0.54844,0.84554,0.6095,0.06,0.55502,0.54923
+DeepLabV3+ R50 (epoch 80),19 classes,none,Weathering,0.35619,0.55226,0.50082,0.23,0.37069,0.36841
+DeepLabV3+ R50 (epoch 80),19 classes,none,Restformwork,0.3082,0.67002,0.36336,0.01,0.31462,0.30802
+DeepLabV3+ R50 (epoch 80),19 classes,none,ExposedRebars,0.39322,0.64292,0.5031,0.11,0.39667,0.39132
+DeepLabV3+ R50 (epoch 80),19 classes,none,Bearing,0.59639,0.85286,0.66479,0.01,0.62785,0.62733
+DeepLabV3+ R50 (epoch 80),19 classes,none,EJoint,0.41667,0.68696,0.51432,0.02,0.41996,0.40972
+DeepLabV3+ R50 (epoch 80),19 classes,none,Drainage,0.50372,0.75211,0.60399,0.04,0.50857,0.50463
+DeepLabV3+ R50 (epoch 80),19 classes,none,PEquipment,0.65976,0.80311,0.78706,0.77,0.66236,0.65308
+DeepLabV3+ R50 (epoch 80),19 classes,none,JTape,0.29183,0.64515,0.34763,0.01,0.30294,0.30086
+DeepLabV3+ R50 (epoch 80),19 classes,none,WConccor,0.07451,0.19384,0.10798,0.01,0.10222,0.0993
+DeepLabV3+ R50 (epoch 80),19 classes,hflip,Crack,0.27921,0.51626,0.37815,0.34,0.28432,0.28249
+DeepLabV3+ R50 (epoch 80),19 classes,hflip,ACrack,0.48557,0.6247,0.68557,0.91,0.5011,0.48968
+DeepLabV3+ R50 (epoch 80),19 classes,hflip,Wetspot,0.23648,0.4314,0.34357,0.2,0.24517,0.24173
+DeepLabV3+ R50 (epoch 80),19 classes,hflip,Efflorescence,0.34611,0.69446,0.40828,0.24,0.35247,0.34842
+DeepLabV3+ R50 (epoch 80),19 classes,hflip,Rust,0.39304,0.69309,0.47585,0.21,0.40127,0.39819
+DeepLabV3+ R50 (epoch 80),19 classes,hflip,Rockpocket,0.11033,0.36332,0.13677,0.01,0.12007,0.11591
+DeepLabV3+ R50 (epoch 80),19 classes,hflip,Hollowareas,0.52401,0.77491,0.61809,0.19,0.5364,0.53296
+DeepLabV3+ R50 (epoch 80),19 classes,hflip,Cavity,0.19602,0.3384,0.31782,0.59,0.19768,0.17093
+DeepLabV3+ R50 (epoch 80),19 classes,hflip,Spalling,0.40307,0.63194,0.52673,0.51,0.40309,0.40074
+DeepLabV3+ R50 (epoch 80),19 classes,hflip,Graffiti,0.55153,0.85083,0.61057,0.08,0.56072,0.55377
+DeepLabV3+ R50 (epoch 80),19 classes,hflip,Weathering,0.3563,0.55669,0.49743,0.23,0.37136,0.36893
+DeepLabV3+ R50 (epoch 80),19 classes,hflip,Restformwork,0.31411,0.69387,0.36464,0.03,0.33668,0.32696
+DeepLabV3+ R50 (epoch 80),19 classes,hflip,ExposedRebars,0.38377,0.64395,0.48714,0.28,0.40439,0.39613
+DeepLabV3+ R50 (epoch 80),19 classes,hflip,Bearing,0.59996,0.86229,0.66353,0.01,0.63791,0.63677
+DeepLabV3+ R50 (epoch 80),19 classes,hflip,EJoint,0.42361,0.70086,0.5171,0.01,0.43882,0.42506
+DeepLabV3+ R50 (epoch 80),19 classes,hflip,Drainage,0.50804,0.76063,0.60472,0.44,0.51476,0.50838
+DeepLabV3+ R50 (epoch 80),19 classes,hflip,PEquipment,0.67177,0.81758,0.79021,0.49,0.67186,0.66458
+DeepLabV3+ R50 (epoch 80),19 classes,hflip,JTape,0.28943,0.65503,0.34149,0.01,0.30559,0.30157
+DeepLabV3+ R50 (epoch 80),19 classes,hflip,WConccor,0.07103,0.20917,0.0971,0.01,0.10023,0.09577
+DeepLabV3+ R50 (epoch 80),7 defect classes,none,Crack,0.27741,0.5046,0.38124,0.25,0.27932,0.27735
+DeepLabV3+ R50 (epoch 80),7 defect classes,none,ACrack,0.47579,0.61081,0.68278,0.92,0.48841,0.47746
+DeepLabV3+ R50 (epoch 80),7 defect classes,none,Efflorescence,0.3399,0.67777,0.40542,0.18,0.34814,0.34457
+DeepLabV3+ R50 (epoch 80),7 defect classes,none,Rust,0.39215,0.68998,0.47603,0.17,0.40059,0.39849
+DeepLabV3+ R50 (epoch 80),7 defect classes,none,Cavity,0.19913,0.34239,0.32246,0.43,0.19937,0.1761
+DeepLabV3+ R50 (epoch 80),7 defect classes,none,Spalling,0.40019,0.62428,0.52716,0.45,0.40032,0.39845
+DeepLabV3+ R50 (epoch 80),7 defect classes,none,ExposedRebars,0.39322,0.64292,0.5031,0.11,0.39667,0.39132
+DeepLabV3+ R50 (epoch 80),7 defect classes,hflip,Crack,0.27921,0.51626,0.37815,0.34,0.28432,0.28249
+DeepLabV3+ R50 (epoch 80),7 defect classes,hflip,ACrack,0.48557,0.6247,0.68557,0.91,0.5011,0.48968
+DeepLabV3+ R50 (epoch 80),7 defect classes,hflip,Efflorescence,0.34611,0.69446,0.40828,0.24,0.35247,0.34842
+DeepLabV3+ R50 (epoch 80),7 defect classes,hflip,Rust,0.39304,0.69309,0.47585,0.21,0.40127,0.39819
+DeepLabV3+ R50 (epoch 80),7 defect classes,hflip,Cavity,0.19602,0.3384,0.31782,0.59,0.19768,0.17093
+DeepLabV3+ R50 (epoch 80),7 defect classes,hflip,Spalling,0.40307,0.63194,0.52673,0.51,0.40309,0.40074
+DeepLabV3+ R50 (epoch 80),7 defect classes,hflip,ExposedRebars,0.38377,0.64395,0.48714,0.28,0.40439,0.39613

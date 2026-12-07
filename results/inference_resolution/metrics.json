@@ -1,0 +1,12 @@
+{
+ "n_images": 975,
+ "share_source_short_side_below_1280": 0.6102564102564103,
+ "models": {
+  "dinov2_ep80": {
+   "name": "DINOv2-L/14 + UPerNet (epoch 80)",
+   "run": "dinov2_l_upernet_repro_s42__20261127_190936",
+   "epoch": 80,
+   "log_miou19": 0.48817840290933273
+  }
+ }
+}

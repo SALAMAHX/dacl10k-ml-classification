@@ -1,7 +1,0 @@
-== seg7_segformer_b2_plateau_bs16 | segformer + mit_b2 | 7 classes | device=cuda | params=24,723,911 | train=5893 val=1041
-epoch  1 | train loss 0.8642 | val loss 0.7662 mIoU 0.0155 | lr 1.0e-02 | 126s
-epoch  2 | train loss 0.8624 | val loss 0.7636 mIoU 0.0177 | lr 1.0e-02 | 121s
-epoch  3 | train loss 0.8590 | val loss 0.7528 mIoU 0.0224 | lr 1.0e-02 | 122s
-epoch  4 | train loss 0.8613 | val loss 0.7516 mIoU 0.0231 | lr 1.0e-02 | 121s
-epoch  5 | train loss 0.8690 | val loss 0.7557 mIoU 0.0212 | lr 1.0e-02 | 122s
-epoch  6 | train loss 0.8645 | val loss 0.7505 mIoU 0.0237 | lr 1.0e-02 | 122s

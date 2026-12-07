@@ -1,7 +1,0 @@
-== binary_finetune_lr3e-4 | task=binary strategy=finetune device=mps | train=5893 val=1041 | trainable params=11,177,025
-epoch  1 | train loss 1.0210 acc 0.615 | val loss 0.9408 acc 0.625 F1 0.472 | 33s
-epoch  2 | train loss 0.8583 acc 0.705 | val loss 1.2098 acc 0.707 F1 0.454 | 22s
-epoch  3 | train loss 0.8263 acc 0.708 | val loss 1.0930 acc 0.765 F1 0.444 | 22s
-epoch  4 | train loss 0.7412 acc 0.758 | val loss 1.3846 acc 0.721 F1 0.444 | 22s
-early stopping: no val-F1 improvement for 3 epochs
-done: best epoch 1, val F1 0.472, 99s

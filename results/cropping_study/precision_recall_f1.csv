@@ -1,0 +1,4 @@
+method,seeds,miou19,mean_precision19,mean_recall19,mean_f1_19,miou7,mean_precision7,mean_recall7,mean_f1_7,source
+Starting checkpoint (epoch 80),42,48.82,71.72,57.22,62.68,44.35,70.42,54.1,60.54,results/augmentation_study_19class/per_run.csv
+Matched baseline (+10 epochs),42,48.51,68.81,58.75,62.74,43.58,66.54,55.04,59.93,results/augmentation_study_19class/per_run.csv
+Defect-aware crops (+10 epochs),42,48.03,67.42,58.9,62.23,42.53,63.6,55.34,58.71,results/augmentation_study_19class/per_run.csv

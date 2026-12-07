@@ -1,6 +1,0 @@
-subset,images,regions,regions_per_image,crack_percent
-train,5893,46035,7.81,24.91
-val,1041,8121,7.8,24.88
-test,975,8167,8.38,26.05
-unlabeled,1011,0,,
-dropped_duplicate,2,2,2.0,0.0

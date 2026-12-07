@@ -1,0 +1,82 @@
+{
+ "models": {
+  "dinov2_best": {
+   "name": "DINOv2-L/14 + UPerNet (best epoch)",
+   "run": "dinov2_l_upernet_repro_s42__20261127_190936",
+   "ckpt": "best_ep071_miou0.4901.pt",
+   "epoch": 71,
+   "miou19_05": 0.49007533599127734,
+   "miou7_05": 0.4455636628195459
+  },
+  "dinov2_ep80": {
+   "name": "DINOv2-L/14 + UPerNet (epoch 80)",
+   "run": "dinov2_l_upernet_repro_s42__20261127_190936",
+   "ckpt": "latest.pt",
+   "epoch": 80,
+   "miou19_05": 0.4881772234499825,
+   "miou7_05": 0.44350336312190014
+  },
+  "segformer_best": {
+   "name": "SegFormer-B2 (best epoch)",
+   "run": "segformer_b2_19class_s42__20261202_153737",
+   "ckpt": "best_ep069_miou0.4231.pt",
+   "epoch": 69,
+   "miou19_05": 0.42309355475366195,
+   "miou7_05": 0.3921724893425841
+  },
+  "segformer_ep80": {
+   "name": "SegFormer-B2 (epoch 80)",
+   "run": "segformer_b2_19class_s42__20261202_153737",
+   "ckpt": "latest.pt",
+   "epoch": 80,
+   "miou19_05": 0.42112430544847107,
+   "miou7_05": 0.3880382902630389
+  },
+  "unet_best": {
+   "name": "U-Net R50 (best epoch)",
+   "run": "unet_r50_19class_s42__20261203_003528",
+   "ckpt": "best_ep078_miou0.3572.pt",
+   "epoch": 78,
+   "miou19_05": 0.3572112477000668,
+   "miou7_05": 0.33983731135773004
+  },
+  "unet_ep80": {
+   "name": "U-Net R50 (epoch 80)",
+   "run": "unet_r50_19class_s42__20261203_003528",
+   "ckpt": "latest.pt",
+   "epoch": 80,
+   "miou19_05": 0.3567918954188703,
+   "miou7_05": 0.3409458352029557
+  },
+  "deeplab_best": {
+   "name": "DeepLabV3+ R50 (best epoch)",
+   "run": "deeplabv3plus_r50_19class_s42__20261202_210744",
+   "ckpt": "best_ep047_miou0.3770.pt",
+   "epoch": 47,
+   "miou19_05": 0.37700910127334003,
+   "miou7_05": 0.3416803388623554
+  },
+  "deeplab_ep80": {
+   "name": "DeepLabV3+ R50 (epoch 80)",
+   "run": "deeplabv3plus_r50_19class_s42__20261202_210744",
+   "ckpt": "latest.pt",
+   "epoch": 80,
+   "miou19_05": 0.3736250325688861,
+   "miou7_05": 0.3539708191125923
+  }
+ },
+ "size_bins": [
+  "< 0.05 %",
+  "0.05-0.5 %",
+  "0.5-5 %",
+  ">= 5 %"
+ ],
+ "width_bins_px": [
+  "1",
+  "2-3",
+  "4-7",
+  "8-15",
+  ">= 16"
+ ],
+ "tolerance_px": 2
+}

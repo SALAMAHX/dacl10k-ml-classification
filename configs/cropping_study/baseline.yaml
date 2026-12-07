@@ -1,0 +1,20 @@
+# Cropping study. Matched baseline: 10 more epochs of the same recipe.
+# Continues the epoch-80 DINOv2-L/14 + UPerNet checkpoint for 10 epochs; final epoch evaluated (no selection). The arms differ only in 'crops'.
+# NOTE: the runs trained with zoom_flip_color + CutMix, not flip + CutMix (see README, "Known issue"); the setting below reproduces what ran.
+name: cropping_baseline
+model: dinov2_l_upernet
+init: dinov2_l_upernet_s42/ckpt/latest.pt   # relative to $DACL_RUNS
+crops: none
+aug: zoom_flip_color
+cutmix: 0.5
+epochs: 10
+bs: 8
+accum: 4
+lr: 2.0e-5
+dec_lr_factor: 10
+wd: 0.01
+warmup: 200
+warmup_start: 0.1
+seed: 42
+save_best: 0
+eval_bs: 4

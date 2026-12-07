@@ -1,8 +1,0 @@
-class,iou_t0.5,iou_tta_t0.5,iou_tta_tuned_cv,threshold_tta_all_val
-Crack,0.2866,0.2894,0.2935,0.3
-ACrack,0.6779,0.6815,0.6844,0.25
-Efflorescence,0.4705,0.4728,0.4656,0.35
-Rust,0.4386,0.4401,0.4536,0.05
-Cavity,0.1019,0.1007,0.1055,0.05
-Spalling,0.4569,0.4632,0.4635,0.35
-ExposedRebars,0.3984,0.405,0.3872,0.05

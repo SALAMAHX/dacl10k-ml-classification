@@ -1,0 +1,9 @@
+model,classes,tta,miou_at_0.5,miou_oracle_per_class_tau,miou_crossfit_per_class_tau,miou_crossfit_per_class_tau_sd,miou_crossfit_global_tau,oracle_global_tau
+"Matched baseline (+10 epochs), seed 42",19 classes,none,0.48513,0.48926,0.48453,0.00152,0.48623,0.25
+"Matched baseline (+10 epochs), seed 42",19 classes,hflip,0.48775,0.49526,0.48857,0.00188,0.48699,0.4
+"Matched baseline (+10 epochs), seed 42",7 defect classes,none,0.43576,0.43915,0.43382,0.00338,0.43678,0.21
+"Matched baseline (+10 epochs), seed 42",7 defect classes,hflip,0.44,0.44509,0.43905,0.00348,0.43882,0.49
+"Defect-aware crops (+10 epochs), seed 42",19 classes,none,0.48026,0.48584,0.47951,0.00166,0.48064,0.3
+"Defect-aware crops (+10 epochs), seed 42",19 classes,hflip,0.48254,0.49406,0.48509,0.00246,0.48753,0.37
+"Defect-aware crops (+10 epochs), seed 42",7 defect classes,none,0.42528,0.43056,0.4229,0.00367,0.42545,0.32
+"Defect-aware crops (+10 epochs), seed 42",7 defect classes,hflip,0.42921,0.43874,0.42959,0.00502,0.43347,0.37

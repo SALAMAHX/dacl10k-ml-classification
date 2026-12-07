@@ -1,0 +1,5 @@
+model,classes,comparison,d_miou,ci_lo,ci_hi
+"Matched baseline (+10 epochs), seed 42",19 classes,"hflip TTA minus none, threshold 0.5",0.00262,-0.00163,0.00684
+"Matched baseline (+10 epochs), seed 42",7 defect classes,"hflip TTA minus none, threshold 0.5",0.00424,-0.00153,0.01135
+"Defect-aware crops (+10 epochs), seed 42",19 classes,"hflip TTA minus none, threshold 0.5",0.00228,-0.00219,0.00661
+"Defect-aware crops (+10 epochs), seed 42",7 defect classes,"hflip TTA minus none, threshold 0.5",0.00393,-0.00143,0.01009
