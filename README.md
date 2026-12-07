@@ -1,6 +1,6 @@
 # Bridge-defect segmentation on DACL10K
 
-Master's research by Meshal Salamah: multi-label semantic segmentation of concrete and steel bridge defects on [dacl10k](https://arxiv.org/abs/2309.00460) (v2), as the perception stage of an automated bridge-inspection system.
+Master's research and ECE 9611 : multi-label semantic segmentation of concrete and steel bridge defects on [dacl10k](https://arxiv.org/abs/2309.00460) (v2), as the perception stage of an automated bridge-inspection system.
 
 ## Approach
 
