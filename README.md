@@ -63,7 +63,7 @@ Restored unchanged in [phase1/](phase1/README.md) from commit `184e2e7`. Split: 
 | SegFormer-B2 | 42.31 | 42.11 | 38.80 | 65.5 / 51.5 | 27.4 M | 98 | 33.9 ms |
 | **DINOv2-L/14 + UPerNet** | **49.01** | **48.82** | **44.35** | 71.7 / 57.2 | 351.3 M | 1,370 | 54.3 ms |
 
-- **Reproduction:** our DINOv2-L/14 + UPerNet reaches 49.01 % against the published 49.16 % ([Khan & Kromanis 2026](https://doi.org/10.58286/33926)), with the published recipe. Our SegFormer-B2 reaches 42.31 % against the published 42.17 %; it is a comparison, not a reproduction, because its learning rate and augmentation differ from the published recipe.
+- **Reproduction:** our DINOv2-L/14 + UPerNet reaches 49.01 % against the published 49.16 % ([Khan & Kromanis 2026](https://doi.org/10.58286/33926)), with the published recipe. Per class the match is less close: the published per-class results are only a chart, but their text gives 16.20 % IoU for WConccor against our 3.6 % (`results/reproduction/per_class.csv`). Their 51.08 % is a three-model ensemble; we train single models only. Our SegFormer-B2 reaches 42.31 % against the published 42.17 %; it is a comparison, not a reproduction, because its learning rate and augmentation differ from the published recipe.
 - **Model differences:** every model is below DINOv2 at epoch 80 in a paired bootstrap. SegFormer-B2 is −6.71 points (95 % CI [−8.22, −5.19]).
 - **Best epoch vs epoch 80:** the best epoch is selected on this same validation split, so best-epoch scores are optimistic. Epoch 80 was fixed in advance and is the main number.
 - **Not a controlled comparison:** the models share the data, loss, input size, epochs and seed, but differ in learning rate, batch size, pretraining and augmentation (see Known issue). One seed per model. No hyperparameter search was run for the 19-class models; they use the published recipe.
@@ -88,12 +88,12 @@ IoU in %, epoch 80, threshold 0.5, from the 19-class models above:
 
 **Negative results** (DINOv2, epoch 80):
 - **Flip TTA:** +0.09 points (CI [−0.25, +0.44]).
-- **Cross-fitted per-class thresholds:** +0.4 to +0.5 points.
-- **Higher-resolution inference** (scored on the 640 grid):
-  - at 960 px: −1.6 points (CI [−2.3, −0.9]);
+- **Cross-fitted thresholds:** +0.38 (per class) to +0.50 (global) points.
+- **Higher-resolution inference** (scored on the 640 grid) trades mIoU for thin-crack recall:
+  - at 960 px: −1.6 points (CI [−2.3, −0.9]); thin-crack recall 42.2 % → 51.2 %;
   - at 1,280 px: −4.0 points;
-  - tiled at 1,280 px: −7.4 points.
-  - Crack IoU stays flat throughout, so resolution is not what limits thin cracks.
+  - tiled at 1,280 px: −7.4 points; thin-crack recall 63.5 %.
+  - Crack IoU shows no significant change at any setting (all CIs include zero).
 
 **Cropping study.** The rule was fixed before any result: compared with a matched baseline, defect-aware cropping had to improve mIoU 19, small-region detection or thin-crack recall without degrading mIoU 19, mIoU 7 or Crack IoU.
 
@@ -101,12 +101,12 @@ IoU in %, epoch 80, threshold 0.5, from the 19-class models above:
 |---|---|---|---|---|---|
 | Matched baseline | 48.51 | 43.58 | 33.79 | 24.88 | 41.36 |
 | Defect-aware crops | 48.03 | 42.53 | 33.93 | 23.59 | 44.29 |
-| Difference [95 % CI] | −0.49 [−1.66, +0.70] | **−1.05** [−3.01, +0.83] | +0.14 [−2.25, +2.66] | −1.28 [−3.21, +0.53] | **+2.93** |
+| Difference [95 % CI] | −0.49 [−1.66, +0.70] | **−1.05** [−3.01, +0.83] | +0.14 [−2.25, +2.66] | −1.28 [−3.21, +0.53] | **+2.93** (no CI) |
 
-- **Decision: FAIL.** Thin-crack recall improved, but mIoU 7 fell by more than the 0.5-point tolerance.
+- **Decision: FAIL.** Thin-crack recall improved, but mIoU 7 fell by more than the 0.5-point tolerance. The CI includes zero, so the drop itself is not established.
 - As the predefined rule specified, seeds 43 and 44 and the random-crop control were therefore not run.
 
-Full tables are in [results/](results/README.md). The comparison with the published numbers under the same inference conditions is in [results/comparison_with_published.csv](results/comparison_with_published.csv). Figures are in [figures/](figures/).
+Full tables are in [results/](results/README.md). The comparison with the published numbers under the same inference conditions is in [results/comparison_with_published.csv](results/comparison_with_published.csv). Figures are in [figures/](figures/). Report figures: Fig. 1 = `fig07`, Fig. 2 = rows 1, 4 and 7 of `fig11`, Fig. 3 = `fig14`.
 
 ![Per-class IoU](figures/fig05_per_class_iou.png)
 ![Small-defect detection](figures/fig07_defect_size_detection_7classes.png)
@@ -123,7 +123,7 @@ So those five runs used `zoom_flip_color` + CutMix instead of the flip + CutMix 
 - **Benchmark:** the comparison is not fully matched in augmentation. The three baselines had stronger augmentation than DINOv2.
 - **Cropping study:** the two arms still differ only in the cropping step.
 
-The configs in `configs/` set `aug: zoom_flip_color` for those runs, so this repository reproduces what was actually run. The reported numbers are unchanged. Any paper text describing the recipe must be corrected accordingly.
+The configs in `configs/` set `aug: zoom_flip_color` for those runs, so this repository reproduces what was actually run. The reported numbers are unchanged.
 
 ## Next stage: end-to-end inspection system
 
@@ -289,6 +289,8 @@ Pretrained weights are downloaded by the libraries on first use. None is stored 
 | Baselines and two or more tree models | majority class, logistic regression, random forest (`phase1/classification/scripts/02_classical_ml.py`). **Only one tree model exists.** |
 | CNN / deep models | ResNet-18 (phase1); U-Net, DeepLabV3+, SegFormer, YOLO11m-seg (phase1); U-Net, DeepLabV3+, SegFormer-B2, DINOv2-L/14 + UPerNet (stage 2) |
 | Parameters, training and inference time, seed | tables above; `phase1/docs/RESULTS_TABLE.md`; `results/benchmark/metrics.json` |
+| MLP | Not trained. |
+| Cross-validation | Not used: one fixed validation split (only the threshold study uses 2-fold cross-fitting). |
 | HPO on validation only | ResNet-18 learning-rate sweep; 33 tuning runs for the 7-class models (`phase1/results/experiment_registry.csv`). No search for the 19-class models. |
 | Model selection on validation | `phase1/classification/README.md`, `phase1/docs/FINAL_SELECTION.md` |
 | One evaluation on the held-out test set | `phase1/docs/TEST_PROTOCOL.md`, `phase1/docs/RESULTS_TABLE.md` (5 Nov 2026) |
@@ -299,7 +301,3 @@ Pretrained weights are downloaded by the libraries on first use. None is stored 
 | Figures from code | `scripts/make_figures.py`, `scripts/qualitative.py` |
 
 Submission: the final commit hash is the one recorded with the course submission (`git log -1`).
-
-## Use of generative AI
-
-Generative-AI assistants (Anthropic Claude, used through Claude Code) gave substantial help: writing and refactoring code, launching and monitoring training and evaluation runs, checking reported numbers against the result files, and drafting and editing documentation. The author reviewed this work and is responsible for it. Every reported number is read from the result files in `results/`, which the scripts in `scripts/` produce.
