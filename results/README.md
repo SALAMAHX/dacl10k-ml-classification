@@ -10,6 +10,7 @@ The release scripts in `scripts/` reproduce these files. On the same inputs and 
 | `reproduction/` | DINOv2-L/14 + UPerNet against Khan & Kromanis (2026) | `scripts/evaluate.py --keys dinov2_best,dinov2_ep80` |
 | `benchmark/` | 4 architectures: mIoU 19 / 7, per-class IoU / P / R / F1, cost, bootstrap against DINOv2 | `scripts/evaluate.py --cost` |
 | `failure_analysis/` | detection by region size, crack width, thresholds, error types | `scripts/failure_analysis.py` |
+| `failure_analysis/small_region_*.csv` | share of label pixels in small regions (640-px val labels, 8-connected) and the IoU bound of the report (Eq. 2, Table IV) | bound = share × IoU / recall, from `benchmark/per_class.csv` |
 | `inference_resolution/` | higher-resolution and tiled inference (negative result) | `scripts/inference_resolution.py` |
 | `tta_thresholds/` | flip TTA and class thresholds (negative result) | `scripts/inference_tta_thresholds.py` |
 | `cropping_study/` | defect-aware cropping against the matched baseline, and the predefined decision rule (**FAIL**) | `scripts/cropping_study.py` |

@@ -3,5 +3,3 @@ model,source,protocol,miou19,miou7,crack_iou
 SegFormer-B2 (published),"Khan & Kromanis 2026, Tab. 1","A: all train -> official val (975), 640x640, thr 0.5, 19 classes",0.4217,,
 DINOv2-L + UPerNet (published),"Khan & Kromanis 2026, Tab. 1","A: all train -> official val (975), 640x640, thr 0.5, 19 classes",0.4916,,
 DINOv2-L + UPerNet (ours),dinov2_l_upernet_repro_s42__20261127_190936,"A: all train -> official val (975), 640x640, thr 0.5, 19 classes",0.4901,0.4456,0.3316
-"SegFormer-B2 BASE, BCE + Dice (ours)",results/RESULTS_by_experiment.csv,"B: 90 % train -> our internal val (10 % of train), 768 grid, thr 0.5, 7 classes",,0.3859,0.3243
-"SegFormer-B2 E2, + clDice (ours, 3 seeds)",results/RESULTS_by_experiment.csv,"B: 90 % train -> our internal val (10 % of train), 768 grid, thr 0.5, 7 classes",,0.3783,0.3339

@@ -1,0 +1,8 @@
+cls,small_regions,share_pixels_small,iou,recall,bound_points
+Crack,37,0.003454,0.3224,0.4133,0.27
+ACrack,0,0.0,0.5679,0.674,0.0
+Efflorescence,31,0.000479,0.4336,0.5113,0.04
+Rust,560,0.006187,0.5076,0.598,0.53
+Cavity,767,0.019833,0.2408,0.2817,1.7
+Spalling,172,0.002056,0.473,0.5992,0.16
+ExposedRebars,69,0.018564,0.5593,0.7094,1.46

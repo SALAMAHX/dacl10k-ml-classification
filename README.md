@@ -85,7 +85,8 @@ IoU in %, epoch 80, threshold 0.5, from the 19-class models above:
 
 - **DINOv2-L/14 + UPerNet is best on every defect class.** With flip TTA and a cross-fitted global threshold it reaches 45.20 % mIoU 7 (and 49.94 % mIoU 19).
 - **Crack and Cavity are the weakest classes.** Both consist mostly of small or thin regions.
-- **Small and thin defects fail in every model.** At most 13.5 % of crack regions smaller than 0.05 % of the image are detected. Crack centre-line recall is 30 % at 1 px width against 61 % at 8–15 px. Precision is above recall, and most missed defect pixels get no class at all. See [results/failure_analysis](results/failure_analysis).
+- **Small and thin defects fail in every model.** DINOv2 detects 26.2 % of defect regions smaller than 0.05 % of the image (13.5 % for Crack). Crack centre-line recall is 30.3 % at 1 px width against 61.1 % at 8–15 px.
+- **Small regions barely move mIoU.** With all other predictions fixed, detecting every small region perfectly would raise mIoU 7 by at most 0.59 points (`results/failure_analysis/small_region_bound.csv`). Precision is above recall, and most missed defect pixels get no class at all. See [results/failure_analysis](results/failure_analysis).
 
 **Negative results** (DINOv2, epoch 80):
 - **Flip TTA:** +0.09 points (CI [−0.25, +0.44]).
