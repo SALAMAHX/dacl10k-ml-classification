@@ -1,6 +1,6 @@
 # Bridge-defect segmentation on DACL10K
 
-Master's research and ECE 9611 course project: multi-label semantic segmentation of concrete and steel bridge defects on [dacl10k](https://arxiv.org/abs/2309.00460) (v2), as the perception stage of an automated bridge-inspection system.
+Multi-label semantic segmentation of concrete and steel bridge defects on [dacl10k](https://arxiv.org/abs/2309.00460) (v2), as the perception stage of an automated bridge-inspection system.
 
 ## Course context (ECE 9611)
 
@@ -9,7 +9,7 @@ The project has two stages. Stage 1 is restored unchanged in [phase1/](phase1/RE
 | Stage | Commit | Split | What it contains |
 |---|---|---|---|
 | 1. Image-level classification and 7-class segmentation | `184e2e7` (10 Nov 2026), now in `phase1/` | official train → 85 % train / 15 % validation (seed 42); official validation (975 images) frozen as the **test** set | EDA, majority-class, logistic-regression and random-forest baselines on handcrafted features, ResNet-18 classifiers, a learning-rate sweep; 7-class U-Net, DeepLabV3+, SegFormer-B2/B5 and YOLO11m-seg with tuning runs, a selection rule and **one** locked test evaluation (5 Nov 2026) |
-| 2. 19-class benchmark and failure analysis (this page) | `b21754a` onwards | all 6,935 official train images for training; official validation (975 images) for checkpoint monitoring, threshold studies and all reported numbers | the results below |
+| 2. 19-class benchmark and failure analysis (this page) | `4424c0b` onwards | all 6,935 official train images for training; official validation (975 images) for checkpoint monitoring, threshold studies and all reported numbers | the results below |
 
 In stage 2 the official validation split is used for development, so it no longer serves as an untouched test set for the stage-2 models. Every stage-2 number below is a **validation** number. The only held-out test result of the project is the stage-1 locked evaluation (`phase1/docs/RESULTS_TABLE.md`, `phase1/docs/TEST_PROTOCOL.md`).
 
@@ -67,6 +67,7 @@ Restored unchanged in [phase1/](phase1/README.md) from commit `184e2e7`. Split: 
 - **Model differences:** every model is below DINOv2 at epoch 80 in a paired bootstrap. SegFormer-B2 is −6.71 points (95 % CI [−8.22, −5.19]).
 - **Best epoch vs epoch 80:** the best epoch is selected on this same validation split, so best-epoch scores are optimistic. Epoch 80 was fixed in advance and is the main number.
 - **Not a controlled comparison:** the models share the data, loss, input size, epochs and seed, but differ in learning rate, batch size, pretraining and augmentation (see Known issue). One seed per model. No hyperparameter search was run for the 19-class models; they use the published recipe.
+
 ## Results: the 7 defect classes
 
 IoU in %, epoch 80, threshold 0.5, from the 19-class models above:
